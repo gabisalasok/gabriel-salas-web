@@ -55,7 +55,7 @@ Portfolio personal interactivo de **Gabriel Salas** diseñado desde cero con la 
 - Sobre negro las etiquetas y enlaces usan `#C291FF` en lugar de `#7400DF` directo para cumplir contraste AA legible.
 - La experiencia de prueba y confianza se unificó en una sola sección (`#respaldo`) junto con un único marcador de testimonio para evitar bloques vacíos.
 - Se mantuvo un único objetivo directo a WhatsApp sin formulario de contacto, ocultando la barra fija del celular al llegar a `#contacto`.
-- La URL canónica y de Open Graph apunta a `https://bvrst-ork.github.io/gabriel-salas-web/` (actualizar en `index.html` si en el futuro conectás un dominio propio).
+- La URL canónica y de Open Graph apunta a `https://gabisalasok.github.io/gabriel-salas-web/` (actualizar en `index.html` si en el futuro conectás un dominio propio).
 
 ---
 
@@ -69,8 +69,8 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 
 ## 6. Dónde vive y cómo seguir editando en vivo
 
-- **URL pública:** `https://bvrst-ork.github.io/gabriel-salas-web/`
-- **Repositorio público en GitHub:** `https://github.com/BVRST-ORK/gabriel-salas-web` (rama `main`, carpeta raíz `/`, HTTPS con SSL automático de GitHub Pages).
+- **URL pública:** `https://gabisalasok.github.io/gabriel-salas-web/`
+- **Repositorio público en GitHub:** `https://github.com/gabisalasok/gabriel-salas-web` (rama `main`, carpeta raíz `/`, HTTPS con SSL automático de GitHub Pages).
 - **Fecha de primera publicación:** 10 de diciembre de 2026.
 - **Qué queda afuera por `.gitignore` (no se sube):** `revision/`, `revision-muestra/`, `materiales/`, `direccion-de-arte.html` y `BRIEF-ETAPA-1.md`.
 - **Cómo actualizar después sin bajar el sitio:**
