@@ -662,21 +662,21 @@ button,a{font:inherit;color:inherit}
   overflow:hidden;
   display:flex;
   justify-content:center;
-  align-items:flex-start;
+  align-items:center;
 }
 @media (min-width:920px){
-  .avatar-viewport{height:620px;align-items:center}
+  .avatar-viewport{height:620px}
 }
 .avatar-camera{
   position:relative;
-  width:min(326px,80%);
+  width:min(184px,48%);
   aspect-ratio:1100 / 1956;
-  transform-origin:50% 35%;
+  transform-origin:50% 50%;
   transition:transform .58s var(--ease);
   will-change:transform;
 }
 @media (min-width:920px){
-  .avatar-camera{width:min(320px,74%)}
+  .avatar-camera{width:min(320px,74%);transform-origin:50% 35%}
 }
 .avatar-pose{
   position:absolute;

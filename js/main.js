@@ -322,48 +322,48 @@
       pose: 'cabeza',
       zone: { es: '01 · Cabeza', en: '01 · Head' },
       hook: { es: 'Criterio y arquitectura antes de mover un píxel', en: 'Structure and judgment before moving a pixel' },
-      origin: '50% 10%',
-      mobileTransform: 'translateY(8px) scale(1.12)',
+      origin: '50% 15%',
+      mobileTransform: 'scale(1.06)',
       desktopTransform: 'scale(1.16)',
     },
     vision: {
       pose: 'cabeza',
       zone: { es: '02 · Visión', en: '02 · Vision' },
       hook: { es: 'Lectura real para que la IA labure con vos', en: 'Real clarity so AI works with you' },
-      origin: '50% 14%',
-      mobileTransform: 'translateY(6px) scale(1.14)',
+      origin: '50% 18%',
+      mobileTransform: 'scale(1.06)',
       desktopTransform: 'scale(1.16)',
     },
     voz: {
       pose: 'voz',
       zone: { es: '03 · Voz', en: '03 · Voice' },
       hook: { es: 'Trap, electrónica y el pulso detrás de lo que armo', en: 'Trap, electronic music, and my creative pulse' },
-      origin: '50% 16%',
-      mobileTransform: 'translateY(6px) scale(1.12)',
+      origin: '50% 22%',
+      mobileTransform: 'scale(1.06)',
       desktopTransform: 'scale(1.14)',
     },
     pecho: {
       pose: 'pecho',
       zone: { es: '04 · Pecho', en: '04 · Chest' },
       hook: { es: 'Desde el barro, con curiosidad y sin careta', en: 'Built from scratch, zero corporate mask' },
-      origin: '50% 34%',
-      mobileTransform: 'translateY(-18px) scale(1.08)',
+      origin: '50% 42%',
+      mobileTransform: 'scale(1.05)',
       desktopTransform: 'scale(1.1)',
     },
     manos: {
       pose: 'pecho',
       zone: { es: '05 · Manos', en: '05 · Hands' },
       hook: { es: 'Paciencia de jardinero y flujo real con IA', en: 'A gardener’s patience and real AI workflows' },
-      origin: '50% 40%',
-      mobileTransform: 'translateY(-32px) scale(1.06)',
+      origin: '50% 48%',
+      mobileTransform: 'scale(1.05)',
       desktopTransform: 'scale(1.08)',
     },
     piernas: {
       pose: 'piernas',
       zone: { es: '06 · Piernas', en: '06 · Legs' },
       hook: { es: 'Pies en la tierra, bases firmes y lectura de juego', en: 'Feet on the ground, solid bases, field sense' },
-      origin: '50% 56%',
-      mobileTransform: 'translateY(-104px) scale(1.02)',
+      origin: '50% 78%',
+      mobileTransform: 'scale(1.06)',
       desktopTransform: 'scale(1.04)',
     },
   };
@@ -636,7 +636,7 @@
 
     const applyCamera = (id) => {
       if (RM || !id) {
-        camera.style.transformOrigin = '50% 35%';
+        camera.style.transformOrigin = window.innerWidth >= 920 ? '50% 35%' : '50% 50%';
         camera.style.transform = 'none';
         return;
       }
