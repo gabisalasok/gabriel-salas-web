@@ -451,25 +451,24 @@ button,a{font:inherit;color:inherit}
 .firma-badge{
   display:inline-flex;
   align-items:center;
-  gap:8px;
+  justify-content:center;
   min-height:44px;
-  padding:6px 14px;
+  padding:8px 20px;
   border-radius:var(--r-pill);
-  border:1px solid var(--line);
-  background:var(--surface);
-  font-size:.78rem;
-  font-weight:500;
-  color:var(--brand-text);
+  border:1.5px solid var(--ink);
+  background:var(--ink);
+  font-size:.86rem;
+  font-weight:800;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  color:var(--bg);
   text-decoration:none;
   white-space:nowrap;
-  transition:border-color var(--t-hover) var(--ease),scale .15s var(--ease);
+  transition:opacity var(--t-hover) var(--ease),scale .15s var(--ease);
 }
-@media (hover:hover){.firma-badge:hover{border-color:var(--brand-text)}}
+@media (hover:hover){.firma-badge:hover{opacity:.86}}
 .firma-badge:active{scale:.97}
 .firma-badge:focus-visible{outline:2px solid var(--brand-text);outline-offset:3px}
-.firma-mark{width:18px;height:16px;color:var(--brand);overflow:visible;flex:none}
-.firma-trazo{fill:none;stroke:currentColor;stroke-width:26;stroke-linecap:round;stroke-linejoin:round}
-.firma-relleno{fill:currentColor}
 
 .hero-stage{
   position:relative;
