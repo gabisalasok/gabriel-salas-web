@@ -77,6 +77,7 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 - **Cómo actualizar después sin bajar el sitio:**
   1. Editá los archivos en `E:\DESKA\Gabriel Salas Web` (cada sección en `index.html` está delimitada con `<!-- ===== INICIO ... ===== -->` y `<!-- ===== FIN ... ===== -->`).
   2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261212c` en `index.html` y recalculá el hash `integrity="sha384-..."` para ese archivo.
+  3. Hacés `git add .`, `git commit` y `git push origin main` — GitHub Pages reconstruye y actualiza la web online solo en ~30 a 60 segundos mientras la anterior sigue funcionando.
 
 ## 7. Capa de seguridad y rendimiento aplicada
 
@@ -84,4 +85,20 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 - **Integridad de subrecursos (SRI):** `integrity="sha384-..."` en `css/styles.css`, los 4 scripts de `vendor/` y `js/main.js` (protegido contra saltos CRLF mediante `.gitattributes`).
 - **Control de origen y enlaces externos:** `meta referrer` (`strict-origin-when-cross-origin`) y `rel="noopener noreferrer"` en los enlaces salientes; detección IP con `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`, timeout y validación de formato ISO.
 - **Límites propios de GitHub Pages (por diseño):** GitHub Pages incluye HTTPS/HSTS (`max-age=31556952`) y `robots.txt`/`security.txt`; cabeceras HTTP exclusivas de servidor como `X-Frame-Options` / `frame-ancestors`, `X-Content-Type-Options: nosniff` o `Permissions-Policy` requieren proxy o CDN propio delante de un dominio personalizado.
-  3. Hacés `git add .`, `git commit` y `git push origin main` — GitHub Pages reconstruye y actualiza la web online solo en ~30 a 60 segundos mientras la anterior sigue funcionando.
+
+## 8. Estadísticas guardadas (Lighthouse en vivo — 12 de diciembre de 2026)
+
+Medido directamente contra `https://gabisalasok.github.io/gabriel-salas-web/`:
+
+| Métrica | Celular (Antes) | Celular (Después) | Escritorio (Antes) | Escritorio (Después) |
+|---|---|---|---|---|
+| **Performance** | 99 | **99** | 100 | **100** |
+| **Accessibility** | 100 | **100** | 100 | **100** |
+| **Best Practices** | 100 | **100** | 100 | **100** |
+| **SEO** | 100 | **100** | 100 | **100** |
+| **Agentic Browsing** | 50 | **100** (+50) | 50 | **100** (+50) |
+| FCP / LCP / TBT / CLS | 1.4 s / 1.6 s / 0 ms / 0 | 1.5 s / 1.8 s / 0 ms / 0 | 0.3 s / 0.4 s / 0 ms / 0 | 0.4 s / 0.4 s / 0 ms / 0 |
+| Pesos de imagen excedentes (`image-delivery-insight`) | 147 KiB | **14 KiB** (-90%) | 351 KiB | **22 KiB** (-94%) |
+| `csp-xss` (riesgo Alto) | Sin CSP | **Resuelto (CSP estricta)** | Sin CSP | **Resuelto (CSP estricta)** |
+| `valid-source-maps` (`lenis.min.js.map`) | Error 404 | **Resuelto** | Error 404 | **Resuelto** |
+| `label-content-name-mismatch` y `agent-accessibility-tree` | Fallaban (0) | **Resueltos** | Fallaban (0) | **Resueltos** |
