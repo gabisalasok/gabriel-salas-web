@@ -11,7 +11,8 @@ Portfolio personal interactivo de **Gabriel Salas** diseñado desde cero con la 
 - `js/main.js` — Cimientos seguros (`no-js`/`js`, `safe()`), Lenis conectado a ScrollTrigger, máquina de estados de proximidad con histéresis en escritorio, encuadre móvil por zona, toggle **Día / Noche** persistente, selector bilingüe **ES / EN** con detección automática por IP al ingresar (`api.country.is` en HTTP/HTTPS + fallback a `navigator.language` y preferencia guardada en `localStorage` `gs-lang`), barra fija en celular y firma de portada.
 - `vendor/` — Librerías fijadas sin `@latest`: `gsap.min.js` **3.13.0**, `ScrollTrigger.min.js` **3.13.0**, `SplitText.min.js` **3.13.0**, `lenis.min.js` **1.3.11**.
 - `fonts/` — Tipografía oficial **Satoshi** (`Regular`, `Medium`, `Bold`, `Black`).
-- `img/` — Avatares transparentes optimizados a WebP en 640 px y 1100 px (`idle`, `cabeza`, `voz`, `pecho`, `piernas`), portadas de proyectos (`01.webp` Garumar y `02.webp` Jibril en 1920×1080), `favicon.svg`, `apple-touch-icon.png` (180×180) y `og-imagen.jpg` (1200×630). `favicon.ico` (32×32) vive en la raíz.
+- `img/` — Avatares transparentes optimizados a WebP en 420 px, 640 px y 1100 px (`idle`, `cabeza`, `voz`, `pecho`, `piernas`), portadas de proyectos (`01.webp` Garumar y `02.webp` Jibril en 1920×1080), `favicon.svg`, `apple-touch-icon.png` (180×180) y `og-imagen.jpg` (1200×630). `favicon.ico` (32×32) vive en la raíz.
+- `robots.txt`, `sitemap.xml`, `.well-known/security.txt`, `.gitattributes` y `.nojekyll` — Reglas de indexación, contacto de seguridad (RFC 9116) y consistencia LF para hashes SRI.
 - `direccion-de-arte.html` — Hoja de muestra de la Etapa 2 (no se sube como página principal; podés borrarla o ignorarla al publicar).
 - `materiales/` — Recursos fuente originales (no hace falta desplegarlos en producción si querés mantener el repo liviano, aunque no estorban).
 
@@ -75,5 +76,12 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 - **Qué queda afuera por `.gitignore` (no se sube):** `revision/`, `revision-muestra/`, `materiales/`, `direccion-de-arte.html` y `BRIEF-ETAPA-1.md`.
 - **Cómo actualizar después sin bajar el sitio:**
   1. Editá los archivos en `E:\DESKA\Gabriel Salas Web` (cada sección en `index.html` está delimitada con `<!-- ===== INICIO ... ===== -->` y `<!-- ===== FIN ... ===== -->`).
-  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261212b` en `index.html` (por ejemplo a `?v=20261212c`) para evitar caché en navegadores.
+  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261212c` en `index.html` y recalculá el hash `integrity="sha384-..."` para ese archivo.
+
+## 7. Capa de seguridad y rendimiento aplicada
+
+- **Content Security Policy (CSP):** `<meta http-equiv="Content-Security-Policy">` estricta sin `'unsafe-inline'` ni `'unsafe-eval'` (`script-src 'self'` + hash SHA-256 del script guardia, `style-src 'self'`, `connect-src 'self' https://api.country.is`, `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`).
+- **Integridad de subrecursos (SRI):** `integrity="sha384-..."` en `css/styles.css`, los 4 scripts de `vendor/` y `js/main.js` (protegido contra saltos CRLF mediante `.gitattributes`).
+- **Control de origen y enlaces externos:** `meta referrer` (`strict-origin-when-cross-origin`) y `rel="noopener noreferrer"` en los enlaces salientes; detección IP con `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`, timeout y validación de formato ISO.
+- **Límites propios de GitHub Pages (por diseño):** GitHub Pages incluye HTTPS/HSTS (`max-age=31556952`) y `robots.txt`/`security.txt`; cabeceras HTTP exclusivas de servidor como `X-Frame-Options` / `frame-ancestors`, `X-Content-Type-Options: nosniff` o `Permissions-Policy` requieren proxy o CDN propio delante de un dominio personalizado.
   3. Hacés `git add .`, `git commit` y `git push origin main` — GitHub Pages reconstruye y actualiza la web online solo en ~30 a 60 segundos mientras la anterior sigue funcionando.

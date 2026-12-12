@@ -46,8 +46,8 @@
     'GT', 'HN', 'MX', 'NI', 'PA', 'PY', 'PE', 'PR', 'UY', 'VE',
   ]);
 
-  const I18N = {
-    es: {
+  const I18N = Object.freeze({
+    es: Object.freeze({
       'meta.title': 'Gabriel Salas | Diseño web, sistemas e IA aplicada',
       'meta.desc': 'Diseño sistemas, armo webs a medida y doy charlas personalizadas para que uses la inteligencia artificial con criterio real, no por moda.',
       'nav.system': 'El sistema',
@@ -166,8 +166,8 @@
       'wa.garumar': 'Hola Gabi, vi lo que hiciste en garumar.com y quería charlar sobre una web.',
       'wa.soundcloud': 'Hola Gabi, escuché lo que subiste a SoundCloud y quería escribirte.',
       'wa.close': 'Hola Gabi, recorrí tu web y me gustaría charlar sobre un proyecto o una charla.',
-    },
-    en: {
+    }),
+    en: Object.freeze({
       'meta.title': 'Gabriel Salas | Web design, systems & applied AI',
       'meta.desc': 'I design systems, build custom websites, and host personalized talks so you use AI with real judgment, not hype.',
       'nav.system': 'The system',
@@ -286,14 +286,14 @@
       'wa.garumar': 'Hi Gabi, I saw your work on garumar.com and wanted to talk about a site.',
       'wa.soundcloud': 'Hi Gabi, I listened to your tracks on SoundCloud and wanted to reach out.',
       'wa.close': 'Hi Gabi, I went through your site and would love to chat about a project or a talk.',
-    },
-  };
+    }),
+  });
 
   let currentLang = 'es';
   const splitInstances = new Map();
 
   // Declarative 6-node metadata (with ES/EN preview hooks)
-  const NODES = {
+  const NODES = Object.freeze({
     cabeza: {
       pose: 'cabeza',
       zone: { es: '01 · Cabeza', en: '01 · Head' },
@@ -342,7 +342,7 @@
       mobileTransform: 'scale(1.06)',
       desktopTransform: 'scale(1.04)',
     },
-  };
+  });
 
   let vozMuted = true;
   try {
@@ -399,7 +399,12 @@
     const langBtn = $('#langToggle');
     const langLabel = $('[data-lang-label]');
     if (langBtn) {
-      langBtn.setAttribute('aria-label', targetLang === 'es' ? 'Switch language to English' : 'Cambiar idioma a español');
+      langBtn.setAttribute(
+        'aria-label',
+        targetLang === 'es'
+          ? 'ES / EN — Switch language to English'
+          : 'EN / ES — Cambiar idioma a español'
+      );
     }
     if (langLabel) {
       langLabel.textContent = targetLang === 'es' ? 'ES / EN' : 'EN / ES';
@@ -428,7 +433,10 @@
   // Inicialización de idioma: localStorage -> navigator.language -> IP (solo en http/https)
   safe(() => {
     let savedLang = null;
-    try { savedLang = localStorage.getItem('gs-lang'); } catch (e) { /* sin almacenamiento */ }
+    try {
+      const rawLang = localStorage.getItem('gs-lang');
+      if (rawLang === 'es' || rawLang === 'en') savedLang = rawLang;
+    } catch (e) { /* sin almacenamiento */ }
 
     const navLang = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
     const initialLang = savedLang || navLang;
@@ -445,11 +453,18 @@
     if (!savedLang && /^https?:$/i.test(window.location.protocol) && typeof window.fetch === 'function') {
       const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
       const timer = ctrl ? setTimeout(() => ctrl.abort(), 2200) : null;
-      fetch('https://api.country.is/', ctrl ? { signal: ctrl.signal } : undefined)
+      fetch('https://api.country.is/', {
+        signal: ctrl ? ctrl.signal : undefined,
+        credentials: 'omit',
+        mode: 'cors',
+        referrerPolicy: 'no-referrer',
+      })
         .then((r) => (r.ok ? r.json() : null))
         .then((data) => {
-          if (!data || !data.country) return;
-          const detected = ES_COUNTRIES.has(String(data.country).toUpperCase()) ? 'es' : 'en';
+          if (!data || typeof data.country !== 'string') return;
+          const code = data.country.trim().toUpperCase();
+          if (!/^[A-Z]{2}$/.test(code)) return;
+          const detected = ES_COUNTRIES.has(code) ? 'es' : 'en';
           if (detected !== currentLang) applyLanguage(detected, false);
         })
         .catch(() => { /* respaldo silencioso a navigator.language */ })
@@ -459,8 +474,11 @@
 
   // 3a. Asegurar enlace de WhatsApp codificado si algún botón no tuviera data-i18n-wa
   safe(() => {
+    const cleanPhone = /^\d{8,15}$/.test(WA) ? WA : '';
+    if (!cleanPhone) return;
     $$('[data-wa]').forEach((a) => {
-      a.href = `https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`;
+      const msg = String(a.dataset.wa || '').slice(0, 400);
+      a.href = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(msg)}`;
     });
   });
 

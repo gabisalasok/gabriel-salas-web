@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xMEne5xSNlgeOligOATNEvyFpyN5H3HG/E/qDyG8S5Y='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.country.is; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <title>Gabriel Salas | Diseño web, sistemas e IA aplicada</title>
   <meta name="description" content="Diseño sistemas, armo webs a medida y doy charlas personalizadas para que uses la inteligencia artificial con criterio real, no por moda.">
   <link rel="canonical" href="https://gabisalasok.github.io/gabriel-salas-web/">
@@ -23,13 +25,15 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
-  <!-- Fuentes Satoshi precargadas -->
+  <!-- Fuentes Satoshi e imagen principal precargadas -->
   <link rel="preload" as="font" type="font/otf" href="fonts/Satoshi-Black.otf" crossorigin>
+  <link rel="preload" as="font" type="font/otf" href="fonts/Satoshi-Bold.otf" crossorigin>
   <link rel="preload" as="font" type="font/otf" href="fonts/Satoshi-Regular.otf" crossorigin>
+  <link rel="preload" as="image" imagesrcset="img/gabriel-idle-420.webp 420w, img/gabriel-idle-640.webp 640w, img/gabriel-idle-1100.webp 1100w" imagesizes="(max-width: 759px) 220px, 360px" fetchpriority="high">
 
   <!-- Guardia no-js / js -->
   <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
-  <link rel="stylesheet" href="css/styles.css?v=20261212b">
+  <link rel="stylesheet" href="css/styles.css?v=20261212c" integrity="sha384-KVwjTeEnaBIASB1aXiEQcvkCDAs2VTy8tFWjAvoxw3DU7EiFvZHYnYRh+DGmgsf9">
 
   <!-- Datos estructurados -->
   <script type="application/ld+json">
@@ -51,7 +55,7 @@
   <a class="skip-link" href="#contenido">Ir al contenido principal</a>
 
   <!-- Sprite oficial en curvas (isotipo y marcas) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <svg class="sr-sprite" width="0" height="0" aria-hidden="true">
     <defs>
       <path id="gs-iso" d="M548.57,171.43h-68.57c-28.4,0-51.43,23.03-51.43,51.43v34.46c-.09,48.34-39.66,85.46-85.55,85.54h-34.45c-28.4,0-51.43-23.02-51.43-51.43v-68.57c0-28.4,23.03-51.43,51.43-51.43h68.57c28.4,0,51.43-23.02,51.43-51.43V51.43c0-28.4-23.02-51.43-51.43-51.43h-108.95C133.89,0,13.96,98.19,1.21,231.88c-14.63,153.37,105.59,282.4,255.94,282.4h120c28.4,0,51.43-23.03,51.43-51.43v-34.36c.04-43.99,34.14-85.64,85.72-85.64h34.28c28.4,0,51.43-23.02,51.43-51.43v-68.57c0-28.4-23.02-51.43-51.43-51.43"/>
       <g id="gs-wordmark-compact">
@@ -95,7 +99,7 @@
       </nav>
 
       <div class="nav__controls">
-        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language to English">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="ES / EN — Switch language to English">
           <span data-lang-label>ES / EN</span>
         </button>
 
@@ -108,7 +112,7 @@
            data-wa="Hola Gabi, vi tu portfolio y quería charlar con vos."
            data-i18n-wa="wa.hero"
            href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20portfolio%20y%20quer%C3%ADa%20charlar%20con%20vos."
-           target="_blank" rel="noopener">
+           target="_blank" rel="noopener noreferrer">
           <span class="roll"><span class="roll__txt" data-text="Hablemos por WhatsApp" data-i18n-roll="cta.whatsapp">Hablemos por WhatsApp</span></span>
         </a>
 
@@ -129,7 +133,7 @@
        data-wa="Hola Gabi, vi tu portfolio y quería charlar con vos."
        data-i18n-wa="wa.hero"
        href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20portfolio%20y%20quer%C3%ADa%20charlar%20con%20vos."
-       target="_blank" rel="noopener"
+       target="_blank" rel="noopener noreferrer"
        data-i18n="cta.whatsapp">
       Hablemos por WhatsApp
     </a>
@@ -143,7 +147,7 @@
 
       <div class="wrap hero__top-meta">
         <p class="hero__eyebrow" data-i18n="hero.eyebrow">Diseño, sistemas e IA aplicada</p>
-        <a class="firma-badge" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener" data-i18n="hero.badge">Portfolio</a>
+        <a class="firma-badge" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer" data-i18n="hero.badge">Portfolio</a>
       </div>
 
       <div class="wrap hero-stage">
@@ -154,8 +158,14 @@
 
         <div class="hero__figure-wrap" data-hero-img data-camino-desde>
           <picture>
-            <source media="(min-width: 760px)" srcset="img/gabriel-idle-1100.webp">
-            <img class="hero__avatar" src="img/gabriel-idle-640.webp" width="1100" height="1956" alt="Gabriel Salas de pie frente a su portfolio interactivo" fetchpriority="high">
+            <img class="hero__avatar"
+                 src="img/gabriel-idle-420.webp"
+                 srcset="img/gabriel-idle-420.webp 420w, img/gabriel-idle-640.webp 640w, img/gabriel-idle-1100.webp 1100w"
+                 sizes="(max-width: 759px) 220px, 360px"
+                 width="1100" height="1956"
+                 alt="Gabriel Salas de pie frente a su portfolio interactivo"
+                 decoding="sync"
+                 fetchpriority="high">
           </picture>
         </div>
 
@@ -169,7 +179,7 @@
                data-wa="Hola Gabi, vi tu portfolio y quería charlar con vos."
                data-i18n-wa="wa.hero"
                href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20portfolio%20y%20quer%C3%ADa%20charlar%20con%20vos."
-               target="_blank" rel="noopener">
+               target="_blank" rel="noopener noreferrer">
               <span class="roll"><span class="roll__txt" data-text="Hablemos por WhatsApp" data-i18n-roll="cta.whatsapp">Hablemos por WhatsApp</span></span>
             </a>
             <a class="hero__secondary" href="#nodos" data-i18n="hero.secondary">Mi sistema</a>
@@ -195,28 +205,23 @@
               <div class="avatar-camera" id="avatarCamera">
                 <!-- Postura 1: Idle -->
                 <picture class="avatar-pose is-active" data-pose="idle" aria-hidden="false">
-                  <source media="(min-width: 760px)" srcset="img/gabriel-idle-1100.webp">
-                  <img src="img/gabriel-idle-640.webp" width="1100" height="1956" alt="Gabriel Salas en postura neutra" loading="lazy">
+                  <img src="img/gabriel-idle-420.webp" srcset="img/gabriel-idle-420.webp 420w, img/gabriel-idle-640.webp 640w, img/gabriel-idle-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas en postura neutra" loading="lazy" decoding="async">
                 </picture>
                 <!-- Postura 2: Cabeza / Mirada -->
                 <picture class="avatar-pose" data-pose="cabeza" aria-hidden="true">
-                  <source media="(min-width: 760px)" srcset="img/gabriel-cabeza-1100.webp">
-                  <img src="img/gabriel-cabeza-640.webp" width="1100" height="1956" alt="Gabriel Salas pensando con cubo violeta" loading="lazy">
+                  <img src="img/gabriel-cabeza-420.webp" srcset="img/gabriel-cabeza-420.webp 420w, img/gabriel-cabeza-640.webp 640w, img/gabriel-cabeza-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas pensando con cubo violeta" loading="lazy" decoding="async" fetchpriority="low">
                 </picture>
                 <!-- Postura 3: Voz / Música -->
                 <picture class="avatar-pose" data-pose="voz" aria-hidden="true">
-                  <source media="(min-width: 760px)" srcset="img/gabriel-voz-1100.webp">
-                  <img src="img/gabriel-voz-640.webp" width="1100" height="1956" alt="Gabriel Salas escuchando música con ondas violetas" loading="lazy">
+                  <img src="img/gabriel-voz-420.webp" srcset="img/gabriel-voz-420.webp 420w, img/gabriel-voz-640.webp 640w, img/gabriel-voz-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas escuchando música con ondas violetas" loading="lazy" decoding="async" fetchpriority="low">
                 </picture>
                 <!-- Postura 4: Pecho / Manos -->
                 <picture class="avatar-pose" data-pose="pecho" aria-hidden="true">
-                  <source media="(min-width: 760px)" srcset="img/gabriel-pecho-1100.webp">
-                  <img src="img/gabriel-pecho-640.webp" width="1100" height="1956" alt="Gabriel Salas sosteniendo un brote y un nodo violeta" loading="lazy">
+                  <img src="img/gabriel-pecho-420.webp" srcset="img/gabriel-pecho-420.webp 420w, img/gabriel-pecho-640.webp 640w, img/gabriel-pecho-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas sosteniendo un brote y un nodo violeta" loading="lazy" decoding="async" fetchpriority="low">
                 </picture>
                 <!-- Postura 5: Piernas / Bases -->
                 <picture class="avatar-pose" data-pose="piernas" aria-hidden="true">
-                  <source media="(min-width: 760px)" srcset="img/gabriel-piernas-1100.webp">
-                  <img src="img/gabriel-piernas-640.webp" width="1100" height="1956" alt="Gabriel Salas con el pie sobre una pelota de fútbol" loading="lazy">
+                  <img src="img/gabriel-piernas-420.webp" srcset="img/gabriel-piernas-420.webp 420w, img/gabriel-piernas-640.webp 640w, img/gabriel-piernas-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas con el pie sobre una pelota de fútbol" loading="lazy" decoding="async" fetchpriority="low">
                 </picture>
 
                 <!-- 6 anclas accesibles sobre las zonas del cuerpo -->
@@ -260,7 +265,7 @@
 
             <div class="node-panel" aria-live="polite">
               <!-- Nodo 1: Cabeza -->
-              <article class="node-card" id="panel-cabeza" role="tabpanel" data-node-panel="cabeza">
+              <div class="node-card" id="panel-cabeza" role="tabpanel" data-node-panel="cabeza">
                 <div class="node-card__head">
                   <span class="node-card__eyebrow" data-i18n="n1.eyebrow">01 · Cabeza · Criterio</span>
                   <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
@@ -268,7 +273,7 @@
                 <h3 class="node-card__title" data-i18n="n1.title">Pensar la estructura antes de mover una sola pieza</h3>
                 <p class="node-card__text" data-i18n="n1.text">La tecnología amplifica cómo pensás. Por eso, antes de abrir un editor o diseñar algo, tenés que ordenar las ideas. Uso pensamiento crítico, diseño y código para bajar lo que vos tenés en la cabeza a una web clara, rápida y que tenga sentido con lo que querés comunicar.</p>
                 <div class="node-card__extra">
-                  <span data-i18n="n1.extra1">Proyecto en línea: </span><a href="https://garumar.com" target="_blank" rel="noopener">garumar.com</a>
+                  <span data-i18n="n1.extra1">Proyecto en línea: </span><a href="https://garumar.com" target="_blank" rel="noopener noreferrer">garumar.com</a>
                 </div>
                 <div class="node-card__actions">
                   <a class="btn btn--primary btn--sm"
@@ -276,12 +281,12 @@
                      data-i18n-wa="wa.cabeza"
                      data-i18n="n1.cta"
                      href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20estuve%20viendo%20el%20nodo%20Cabeza%20y%20quer%C3%ADa%20charlar%20sobre%20una%20web."
-                     target="_blank" rel="noopener">Hablemos de tu web</a>
+                     target="_blank" rel="noopener noreferrer">Hablemos de tu web</a>
                 </div>
-              </article>
+              </div>
 
               <!-- Nodo 2: Visión -->
-              <article class="node-card" id="panel-vision" role="tabpanel" data-node-panel="vision">
+              <div class="node-card" id="panel-vision" role="tabpanel" data-node-panel="vision">
                 <div class="node-card__head">
                   <span class="node-card__eyebrow" data-i18n="n2.eyebrow">02 · Visión · Acompañamiento</span>
                   <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
@@ -294,12 +299,12 @@
                      data-i18n-wa="wa.vision"
                      data-i18n="n2.cta"
                      href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20estuve%20viendo%20el%20nodo%20Visi%C3%B3n%20y%20quer%C3%ADa%20consultarte%20por%20acompa%C3%B1amiento."
-                     target="_blank" rel="noopener">Charlemos de tu caso</a>
+                     target="_blank" rel="noopener noreferrer">Charlemos de tu caso</a>
                 </div>
-              </article>
+              </div>
 
               <!-- Nodo 3: Voz -->
-              <article class="node-card" id="panel-voz" role="tabpanel" data-node-panel="voz">
+              <div class="node-card" id="panel-voz" role="tabpanel" data-node-panel="voz">
                 <div class="node-card__head">
                   <span class="node-card__eyebrow" data-i18n="n3.eyebrow">03 · Música y ritmo</span>
                   <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
@@ -308,7 +313,7 @@
                 <p class="node-card__text" data-i18n="n3.text">Además de diseñar sistemas, hago música. Produzco música trap y electrónica. Ahí entreno el oído. Aprendí que todo tiene un ritmo: a veces hay que acelerar, a veces hay que sostener y a veces hay que aprender a usar los silencios para que lo que digas tenga peso.</p>
                 <div class="node-card__extra voz-player">
                   <div>
-                    <a href="https://soundcloud.com/jibril-arg" target="_blank" rel="noopener" data-i18n="n3.sc">Escuchar en SoundCloud (jibril-arg)</a>
+                    <a href="https://soundcloud.com/jibril-arg" target="_blank" rel="noopener noreferrer" data-i18n="n3.sc">Escuchar en SoundCloud (jibril-arg)</a>
                     <div class="voz-player__status" id="vozStatus">Audio en silencio por defecto.</div>
                   </div>
                   <button type="button" class="btn btn--ghost btn--sm" id="vozMuteBtn" aria-pressed="true">Silencio activado</button>
@@ -319,12 +324,12 @@
                      data-i18n-wa="wa.voz"
                      data-i18n="n3.cta"
                      href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20nodo%20Voz%20y%20escuch%C3%A9%20tu%20m%C3%BAsica%2C%20quer%C3%ADa%20escribirte."
-                     target="_blank" rel="noopener">Escribime por WhatsApp</a>
+                     target="_blank" rel="noopener noreferrer">Escribime por WhatsApp</a>
                 </div>
-              </article>
+              </div>
 
               <!-- Nodo 4: Pecho -->
-              <article class="node-card" id="panel-pecho" role="tabpanel" data-node-panel="pecho">
+              <div class="node-card" id="panel-pecho" role="tabpanel" data-node-panel="pecho">
                 <div class="node-card__head">
                   <span class="node-card__eyebrow" data-i18n="n4.eyebrow">04 · Pecho · Historia y filosofía</span>
                   <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
@@ -340,12 +345,12 @@
                      data-i18n-wa="wa.pecho"
                      data-i18n="n4.cta"
                      href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20le%C3%AD%20tu%20historia%20en%20la%20web%20y%20quer%C3%ADa%20charlar%20con%20vos."
-                     target="_blank" rel="noopener">Hablemos directo</a>
+                     target="_blank" rel="noopener noreferrer">Hablemos directo</a>
                 </div>
-              </article>
+              </div>
 
               <!-- Nodo 5: Manos -->
-              <article class="node-card" id="panel-manos" role="tabpanel" data-node-panel="manos">
+              <div class="node-card" id="panel-manos" role="tabpanel" data-node-panel="manos">
                 <div class="node-card__head">
                   <span class="node-card__eyebrow" data-i18n="n5.eyebrow">05 · Manos · Oficios y ejecución</span>
                   <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
@@ -358,12 +363,12 @@
                      data-i18n-wa="wa.manos"
                      data-i18n="n5.cta"
                      href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20estuve%20viendo%20el%20nodo%20Manos%20y%20quer%C3%ADa%20consultarte%20por%20tu%20flujo%20con%20IA."
-                     target="_blank" rel="noopener">Consultame sobre flujo IA</a>
+                     target="_blank" rel="noopener noreferrer">Consultame sobre flujo IA</a>
                 </div>
-              </article>
+              </div>
 
               <!-- Nodo 6: Piernas -->
-              <article class="node-card" id="panel-piernas" role="tabpanel" data-node-panel="piernas">
+              <div class="node-card" id="panel-piernas" role="tabpanel" data-node-panel="piernas">
                 <div class="node-card__head">
                   <span class="node-card__eyebrow" data-i18n="n6.eyebrow">06 · Piernas</span>
                   <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
@@ -376,9 +381,9 @@
                      data-i18n-wa="wa.piernas"
                      data-i18n="n6.cta"
                      href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20el%20nodo%20Piernas%20y%20quer%C3%ADa%20charlar%20sobre%20un%20proyecto%20que%20tengo%20en%20mente."
-                     target="_blank" rel="noopener">Armemos tu base</a>
+                     target="_blank" rel="noopener noreferrer">Armemos tu base</a>
                 </div>
-              </article>
+              </div>
             </div>
           </div>
         </div>
@@ -409,7 +414,7 @@
                  data-i18n-wa="wa.h1"
                  data-i18n="h1.cta"
                  href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20quer%C3%ADa%20consultarte%20por%20una%20charla%20sobre%20marketing%20digital%20e%20IA."
-                 target="_blank" rel="noopener">Consultar por charlas</a>
+                 target="_blank" rel="noopener noreferrer">Consultar por charlas</a>
             </div>
           </article>
 
@@ -428,7 +433,7 @@
                  data-i18n-wa="wa.h2"
                  data-i18n="h2.cta"
                  href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20me%20interesa%20aprender%20c%C3%B3mo%20trabaj%C3%A1s%20con%20Gemini%2C%20ChatGPT%20y%20Claude."
-                 target="_blank" rel="noopener">Ver acompañamiento</a>
+                 target="_blank" rel="noopener noreferrer">Ver acompañamiento</a>
             </div>
           </article>
 
@@ -447,7 +452,7 @@
                  data-i18n-wa="wa.h3"
                  data-i18n="h3.cta"
                  href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20estoy%20buscando%20armar%20una%20web%20o%20landing%20y%20quer%C3%ADa%20charlarlo%20con%20vos."
-                 target="_blank" rel="noopener">Charlar sobre una web</a>
+                 target="_blank" rel="noopener noreferrer">Charlar sobre una web</a>
             </div>
           </article>
         </div>
@@ -474,13 +479,13 @@
               <h3 class="work-card__title" data-i18n="p1.title">Garumar · Tienda online y sistema visual</h3>
               <p class="work-card__desc" data-i18n="p1.desc">Trabajé junto al dueño en la identidad de la marca, contenido y ajustes visuales para que la tienda sea clara, rápida y fácil de recorrer.</p>
               <div class="work-card__actions">
-                <a class="btn btn--primary btn--sm" href="https://garumar.com" target="_blank" rel="noopener" data-i18n="p1.visit">Visitar garumar.com</a>
+                <a class="btn btn--primary btn--sm" href="https://garumar.com" target="_blank" rel="noopener noreferrer" data-i18n="p1.visit">Visitar garumar.com</a>
                 <a class="btn btn--ghost btn--sm"
                    data-wa="Hola Gabi, vi lo que hiciste en garumar.com y quería charlar sobre una web."
                    data-i18n-wa="wa.garumar"
                    data-i18n="p1.cta"
                    href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20lo%20que%20hiciste%20en%20garumar.com%20y%20quer%C3%ADa%20charlar%20sobre%20una%20web."
-                   target="_blank" rel="noopener">Charlar de tu web</a>
+                   target="_blank" rel="noopener noreferrer">Charlar de tu web</a>
               </div>
             </div>
           </article>
@@ -496,20 +501,20 @@
               <h3 class="work-card__title" data-i18n="p2.title">Jibril · Laboratorio de música electrónica</h3>
               <p class="work-card__desc" data-i18n="p2.desc">Mis pruebas y producciones de electrónica y trap. El lugar donde entreno el ritmo, la tensión y los silencios que después aplico a cada proyecto.</p>
               <div class="work-card__actions">
-                <a class="btn btn--primary btn--sm" href="https://soundcloud.com/jibril-arg" target="_blank" rel="noopener" data-i18n="p2.visit">Escuchar en SoundCloud</a>
+                <a class="btn btn--primary btn--sm" href="https://soundcloud.com/jibril-arg" target="_blank" rel="noopener noreferrer" data-i18n="p2.visit">Escuchar en SoundCloud</a>
                 <a class="btn btn--ghost btn--sm"
                    data-wa="Hola Gabi, escuché lo que subiste a SoundCloud y quería escribirte."
                    data-i18n-wa="wa.soundcloud"
                    data-i18n="p2.cta"
                    href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20escuch%C3%A9%20lo%20que%20subiste%20a%20SoundCloud%20y%20quer%C3%ADa%20escribirte."
-                   target="_blank" rel="noopener">Escribir por música</a>
+                   target="_blank" rel="noopener noreferrer">Escribir por música</a>
               </div>
             </div>
           </article>
         </div>
 
         <div class="projects-more" data-reveal>
-          <a class="btn btn--ghost" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener" data-i18n="proj.behance">Ver mis trabajos en Behance</a>
+          <a class="btn btn--ghost" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer" data-i18n="proj.behance">Ver mis trabajos en Behance</a>
         </div>
       </div>
     </section>
@@ -579,7 +584,7 @@
            data-wa="Hola Gabi, recorrí tu web y me gustaría charlar sobre un proyecto o una charla."
            data-i18n-wa="wa.close"
            href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20recorr%C3%AD%20tu%20web%20y%20me%20gustar%C3%ADa%20charlar%20sobre%20un%20proyecto%20o%20una%20charla."
-           target="_blank" rel="noopener">
+           target="_blank" rel="noopener noreferrer">
           <span class="roll"><span class="roll__txt" data-text="Hablemos por WhatsApp" data-i18n-roll="cta.whatsapp">Hablemos por WhatsApp</span></span>
         </a>
       </div>
@@ -636,7 +641,7 @@
           <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
           <li><a href="#historia" data-i18n="nav.story">Mi historia</a></li>
           <li><a href="#contacto" data-i18n="foot.contact">Contacto</a></li>
-          <li><a href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener">Behance</a></li>
+          <li><a href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer">Behance</a></li>
         </ul>
       </div>
 
@@ -656,15 +661,15 @@
        data-i18n-wa="wa.hero"
        data-i18n="cta.whatsapp"
        href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20portfolio%20y%20quer%C3%ADa%20charlar%20con%20vos."
-       target="_blank" rel="noopener">
+       target="_blank" rel="noopener noreferrer">
       Hablemos por WhatsApp
     </a>
   </div>
 
-  <script src="vendor/gsap.min.js" defer></script>
-  <script src="vendor/ScrollTrigger.min.js" defer></script>
-  <script src="vendor/SplitText.min.js" defer></script>
-  <script src="vendor/lenis.min.js" defer></script>
-  <script src="js/main.js?v=20261212b" defer></script>
+  <script src="vendor/gsap.min.js" defer integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc"></script>
+  <script src="vendor/ScrollTrigger.min.js" defer integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh"></script>
+  <script src="vendor/SplitText.min.js" defer integrity="sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q"></script>
+  <script src="vendor/lenis.min.js" defer integrity="sha384-v5v9TZe0Qv8TraZzfqnGlZgHEUpkRhdqVkaWUkI6+BIsJOU0WxUuNx4/f6KcSCUK"></script>
+  <script src="js/main.js?v=20261212c" defer integrity="sha384-Sl4R4OWKkZb9+5jUZ7dDXpTXExYcC43glSxO1yextwXwvHHTUOMCoNHCzR3fNzeQ"></script>
 </body>
 </html>
