@@ -6,7 +6,7 @@ Portfolio personal interactivo de **Gabriel Salas** diseñado desde cero con la 
 
 ## 1. Estructura de archivos
 
-- `index.html` — Página principal con secciones independientes comentadas (`INICIO` / `FIN`), sprite SVG en curvas y los 6 nodos del cuerpo en DOM semántico accesible.
+- `index.html`, `lucidez.html`, `sistemico.html`, `avancemos.html` — Sitio unificado en GitHub Pages: página principal (con los 5 nodos del cuerpo en DOM semántico accesible) + Paso 01 **Lucidez**, Paso 02 **Sistémico** y **Avancemos**.
 - `css/styles.css` — Sistema de diseño completo con tokens en `:root` para **Modo Noche** (por defecto) y **Modo Día** (`html[data-theme="light"]`), responsive móvil primero y soporte de `prefers-reduced-motion`.
 - `js/main.js` — Cimientos seguros (`no-js`/`js`, `safe()`), Lenis conectado a ScrollTrigger, máquina de estados de proximidad con histéresis en escritorio, encuadre móvil por zona, toggle **Día / Noche** persistente, selector bilingüe **ES / EN** con detección automática por IP al ingresar (`api.country.is` en HTTP/HTTPS + fallback a `navigator.language` y preferencia guardada en `localStorage` `gs-lang`), barra fija en celular y firma de portada.
 - `vendor/` — Librerías fijadas sin `@latest`: `gsap.min.js` **3.13.0**, `ScrollTrigger.min.js` **3.13.0**, `SplitText.min.js` **3.13.0**, `lenis.min.js` **1.3.11**.
@@ -46,7 +46,7 @@ Portfolio personal interactivo de **Gabriel Salas** diseñado desde cero con la 
 - Historia personal (*desde el barro*, 8 años en radio y agencias de diseño, streaming, mesas estratégicas internacionales, *ser más uno mismo*) y copy directo en primera persona (secciones 0–8 y los 13 mensajes diferenciados de WhatsApp): actualización directa de Gabriel Salas del 9 de diciembre de 2026.
 - Selector bilingüe **ES / EN** (`#langToggle`) con diccionario completo en `js/main.js` y detección automática por IP de ingreso (países hispanohablantes → español; resto → inglés, respetando elección manual previa en `localStorage` `gs-lang`): pedido de Gabriel Salas del 9 de diciembre de 2026.
 - Oferta personalizada (charlas de marketing/IA agéntica, Gemini, ChatGPT, Claude, webs a medida), confirmación del WhatsApp `+54 9 11 2386-9607` y modo oscuro por defecto: confirmación directa de Gabriel Salas del 8 de diciembre de 2026.
-- Enlaces reales integrados: productos estrella **Lucidez** y **Sistémico** en `https://gabisalas-ia.systeme.io/#inicio` (sección **Productos estrella y servicios** y footer), proyecto web `https://garumar.com` (en nodo **01 · Cabeza** y **Trabajos reales**), experimentación en música electrónica `https://soundcloud.com/jibril-arg` (en nodo **03 · Música y ritmo** y **Trabajos reales**) y portfolio completo en Behance `https://www.behance.net/gabisalasok` (portada, **Trabajos reales** y footer).
+- Enlaces reales integrados y unificados en GitHub Pages: **Lucidez** (`lucidez.html`), **Sistémico** (`sistemico.html`) y **Avancemos** (`avancemos.html`), proyecto web `https://garumar.com` (en nodo **01 · Cabeza** y **Trabajos reales**), experimentación sonora `https://soundcloud.com/jibril-arg` (**Trabajos reales**), portfolio completo en Behance `https://www.behance.net/gabisalasok` y redes oficiales (**Instagram** y **YouTube**) en el footer común.
 
 ---
 
@@ -76,7 +76,7 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 - **Qué queda afuera por `.gitignore` (no se sube):** `revision/`, `revision-muestra/`, `materiales/`, `direccion-de-arte.html` y `BRIEF-ETAPA-1.md`.
 - **Cómo actualizar después sin bajar el sitio:**
   1. Editá los archivos en `E:\DESKA\Gabriel Salas Web` (cada sección en `index.html` está delimitada con `<!-- ===== INICIO ... ===== -->` y `<!-- ===== FIN ... ===== -->`).
-  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261226c` en `index.html` y recalculá el hash `integrity="sha384-..."` para ese archivo.
+  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261226d` en los 4 HTML y recalculá el hash `integrity="sha384-..."` para ese archivo.
   3. Hacés `git add .`, `git commit` y `git push origin main` — GitHub Pages reconstruye y actualiza la web online solo en ~30 a 60 segundos mientras la anterior sigue funcionando.
 
 ## 7. Capa de seguridad y rendimiento aplicada
