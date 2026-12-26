@@ -46,7 +46,7 @@ Portfolio personal interactivo de **Gabriel Salas** diseñado desde cero con la 
 - Historia personal (*desde el barro*, 8 años en radio y agencias de diseño, streaming, mesas estratégicas internacionales, *ser más uno mismo*) y copy directo en primera persona (secciones 0–8 y los 13 mensajes diferenciados de WhatsApp): actualización directa de Gabriel Salas del 9 de diciembre de 2026.
 - Selector bilingüe **ES / EN** (`#langToggle`) con diccionario completo en `js/main.js` y detección automática por IP de ingreso (países hispanohablantes → español; resto → inglés, respetando elección manual previa en `localStorage` `gs-lang`): pedido de Gabriel Salas del 9 de diciembre de 2026.
 - Oferta personalizada (charlas de marketing/IA agéntica, Gemini, ChatGPT, Claude, webs a medida), confirmación del WhatsApp `+54 9 11 2386-9607` y modo oscuro por defecto: confirmación directa de Gabriel Salas del 8 de diciembre de 2026.
-- Enlaces reales integrados: proyecto web `https://garumar.com` (en nodo **01 · Cabeza** y **Proyectos y música**), experimentación en música electrónica `https://soundcloud.com/jibril-arg` (en nodo **03 · Voz** y **Proyectos y música**) y portfolio completo en Behance `https://www.behance.net/gabisalasok` (portada, **Proyectos y música** y footer).
+- Enlaces reales integrados: productos estrella **Lucidez** y **Sistémico** en `https://gabisalas-ia.systeme.io/#inicio` (sección **Productos estrella y servicios** y footer), proyecto web `https://garumar.com` (en nodo **01 · Cabeza** y **Trabajos reales**), experimentación en música electrónica `https://soundcloud.com/jibril-arg` (en nodo **03 · Música y ritmo** y **Trabajos reales**) y portfolio completo en Behance `https://www.behance.net/gabisalasok` (portada, **Trabajos reales** y footer).
 
 ---
 
@@ -76,7 +76,7 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 - **Qué queda afuera por `.gitignore` (no se sube):** `revision/`, `revision-muestra/`, `materiales/`, `direccion-de-arte.html` y `BRIEF-ETAPA-1.md`.
 - **Cómo actualizar después sin bajar el sitio:**
   1. Editá los archivos en `E:\DESKA\Gabriel Salas Web` (cada sección en `index.html` está delimitada con `<!-- ===== INICIO ... ===== -->` y `<!-- ===== FIN ... ===== -->`).
-  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261212c` en `index.html` y recalculá el hash `integrity="sha384-..."` para ese archivo.
+  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261226a` en `index.html` y recalculá el hash `integrity="sha384-..."` para ese archivo.
   3. Hacés `git add .`, `git commit` y `git push origin main` — GitHub Pages reconstruye y actualiza la web online solo en ~30 a 60 segundos mientras la anterior sigue funcionando.
 
 ## 7. Capa de seguridad y rendimiento aplicada

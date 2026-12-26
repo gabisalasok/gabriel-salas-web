@@ -898,7 +898,68 @@ button,a{font:inherit;color:inherit}
 }
 .voz-player__status{font-size:.84rem;color:var(--muted)}
 
-/* ===== 3. QUÉ HAGO HOY (ÍNDICE NUMERADO) ===== */
+/* ===== 3. QUÉ HAGO HOY (PRODUCTOS ESTRELLA E ÍNDICE NUMERADO) ===== */
+.star-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+  margin-bottom:clamp(28px,5vw,44px);
+}
+@media (min-width:820px){
+  .star-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+}
+.star-card{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:16px;
+  padding:clamp(22px,3.6vw,30px);
+  border-radius:var(--r-lg);
+  background:var(--surface);
+  border:1px solid var(--line);
+  transition:border-color var(--t-hover) var(--ease);
+}
+.star-card--main{
+  border-color:color-mix(in srgb,var(--brand) 58%,var(--line));
+  box-shadow:0 18px 42px -24px color-mix(in srgb,var(--brand) 42%,transparent);
+}
+@media (hover:hover){.star-card:hover{border-color:var(--brand-text)}}
+.star-card__head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:8px;
+}
+.star-card__tag{
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--brand-text);
+}
+.star-card__pill{
+  display:inline-flex;
+  align-items:center;
+  padding:4px 10px;
+  border-radius:var(--r-pill);
+  background:var(--cta);
+  color:var(--cta-ink);
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+.star-card__title{
+  margin:0 0 8px;
+  font-weight:900;
+  font-size:clamp(1.35rem,3.2vw,1.65rem);
+  letter-spacing:-.025em;
+}
+.star-card__desc{margin:0;color:var(--muted);font-size:.96rem}
+.star-card__actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+
 .offer-list{
   display:grid;
   grid-template-columns:1fr;
