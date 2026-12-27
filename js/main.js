@@ -54,13 +54,11 @@
       'meta.desc.lucidez': 'Paso 01 · Diagnóstico 1 a 1 ($80 USD). Ordenamos tu operación y definimos un plan claro antes de tocar herramientas.',
       'meta.title.sistemico': 'Sistémico | Paso 02 · Implementación — Gabriel Salas',
       'meta.desc.sistemico': 'Paso 02 · Implementación ($400 USD base fija). Procesos, datos e IA aplicada para que tu negocio no dependa de tu memoria.',
-      'meta.title.avancemos': 'Avancemos | Cómo arrancamos — Gabriel Salas',
-      'meta.desc.avancemos': 'Tres pasos directos para revisar tu caso, definir por dónde empezar y poner fecha.',
+      'nav.skip': 'Ir al contenido principal',
       'nav.portfolio': 'Portfolio',
       'nav.system': 'El sistema',
       'nav.lucidez': 'Lucidez',
       'nav.sistemico': 'Sistémico',
-      'nav.avancemos': 'Avancemos',
       'nav.help': 'Lucidez y Sistémico',
       'nav.projects': 'Trabajos',
       'nav.story': 'Mi historia',
@@ -75,7 +73,6 @@
       'hero.line1': 'HOLA,',
       'hero.line2': 'SOY GABI',
       'hero.lead': 'Ayudo a empresarios a ordenarse y usar la IA en su negocio. Menos desorden diario, más horas libres.',
-      'hero.secondary': 'Hablemos por WhatsApp',
       'sys.eyebrow': 'El sistema',
       'sys.title': 'Primero el orden. Después la IA.',
       'sys.reset': 'Vista general',
@@ -232,20 +229,7 @@
       'sis.t5.dt': 'Rango total estimado',
       'sis.t5.dd': 'Según las herramientas pagas que sumes, el total (implementación + licencias) suele quedar entre $400 y $700 USD.',
       'sis.cta': 'Postular mi negocio a Sistémico →',
-      'sis.next': 'Ver cómo arrancamos en Avancemos',
-      'av.eyebrow': 'Cómo arrancamos',
-      'av.lead': 'Tres pasos directos para revisar tu caso, definir por dónde empezar y poner fecha. Sin vueltas.',
-      'av.heroCta': 'Empezar por WhatsApp →',
-      'av.how.eyebrow': 'Cómo trabajamos',
-      'av.how.title': 'Tres pasos directos.',
-      'av.s1.title': 'Me escribís',
-      'av.s1.desc': 'Me contás por WhatsApp cuál es hoy tu principal traba y si apuntás a Lucidez o Sistémico.',
-      'av.s2.title': 'Validamos en minutos',
-      'av.s2.desc': 'Lo vemos por chat o audio corto para confirmar que de verdad te puedo ayudar antes de que pongas un peso.',
-      'av.s3.title': 'Reservamos y arrancamos',
-      'av.s3.desc': 'Coordinamos el pago, fijamos fecha en agenda y empezamos.',
-      'av.cta': 'Hablar con Gabi por WhatsApp →',
-      'av.next': 'Ver Paso 01: Lucidez',
+      'sis.next': 'Ver Paso 01: Lucidez',
       'foot.tagline': 'Gabriel Salas · IA, orden y sistemas para negocios',
       'foot.location': '© 2026 · Formosa, Argentina',
       'foot.top': 'Volver arriba',
@@ -263,7 +247,6 @@
       'wa.sistemico': 'Hola Gabriel, quiero conocer Sistémico y evaluar cómo mejorar la operación de mi negocio.',
       'wa.sistemicoOferta': 'Hola Gabi, revisé Sistémico en tu web. Mi negocio ya vende y quiero postular para implementarlo.',
       'wa.general': 'Hola Gabriel, quiero conversar sobre mi negocio y definir cuál es el mejor punto de partida.',
-      'wa.avancemos': 'Hola Gabi, vi tu web completa. Mi principal traba hoy es [...] y quiero avanzar con [Lucidez / Sistémico].',
     }),
     en: Object.freeze({
       'meta.title': 'Gabriel Salas | AI, order & systems for business owners',
@@ -272,13 +255,11 @@
       'meta.desc.lucidez': 'Step 01 · 1-on-1 Diagnosis ($80 USD). Organize your operation and define a clear plan before touching software.',
       'meta.title.sistemico': 'Sistémico | Step 02 · Implementation — Gabriel Salas',
       'meta.desc.sistemico': 'Step 02 · Implementation ($400 USD flat fee). Workflows, structured data, and practical AI so your business runs cleanly.',
-      'meta.title.avancemos': 'Let’s Start | How we begin — Gabriel Salas',
-      'meta.desc.avancemos': 'Three direct steps to review your case, choose where to start, and set a date.',
+      'nav.skip': 'Skip to main content',
       'nav.portfolio': 'Portfolio',
       'nav.system': 'The system',
       'nav.lucidez': 'Lucidez',
       'nav.sistemico': 'Sistémico',
-      'nav.avancemos': 'Start',
       'nav.help': 'Lucidez & Sistémico',
       'nav.projects': 'Work',
       'nav.story': 'My story',
@@ -293,7 +274,6 @@
       'hero.line1': 'HI, I’M',
       'hero.line2': 'GABI',
       'hero.lead': 'I help business owners organize and use AI in their business. Less daily chaos, more hours back.',
-      'hero.secondary': 'Let’s talk on WhatsApp',
       'sys.eyebrow': 'The system',
       'sys.title': 'Order first. AI second.',
       'sys.reset': 'Full view',
@@ -450,20 +430,7 @@
       'sis.t5.dt': 'Estimated total range',
       'sis.t5.dd': 'Depending on which paid tools you add, total cost (implementation + licenses) usually lands between $400 and $700 USD.',
       'sis.cta': 'Apply for Sistémico →',
-      'sis.next': 'See how we start',
-      'av.eyebrow': 'How we start',
-      'av.lead': 'Three direct steps to review your case, decide where to begin, and book a date.',
-      'av.heroCta': 'Start on WhatsApp →',
-      'av.how.eyebrow': 'How we work',
-      'av.how.title': 'Three direct steps.',
-      'av.s1.title': 'You write to me',
-      'av.s1.desc': 'Tell me on WhatsApp what your main bottleneck is today and whether you are aiming at Lucidez or Sistémico.',
-      'av.s2.title': 'Fast fit check',
-      'av.s2.desc': 'We review it over chat or a quick voice note to confirm I can genuinely help before you pay a dime.',
-      'av.s3.title': 'Book and launch',
-      'av.s3.desc': 'We arrange payment, lock a date on the calendar, and get started.',
-      'av.cta': 'Talk with Gabi on WhatsApp →',
-      'av.next': 'See Step 01: Lucidez',
+      'sis.next': 'See Step 01: Lucidez',
       'foot.tagline': 'Gabriel Salas · AI, order & business systems',
       'foot.location': '© 2026 · Formosa, Argentina',
       'foot.top': 'Back to top',
@@ -481,7 +448,6 @@
       'wa.sistemico': 'Hi Gabriel, I want to learn about Sistémico and how to improve my business operations.',
       'wa.sistemicoOferta': 'Hi Gabi, I reviewed Sistémico on your site. My business is active and I want to apply for implementation.',
       'wa.general': 'Hi Gabriel, I want to talk about my business and find the best starting point.',
-      'wa.avancemos': 'Hi Gabi, I checked your full site. My main bottleneck right now is [...] and I want to move forward with [Lucidez / Sistémico].',
     }),
   });
 
@@ -565,6 +531,10 @@
         a.dataset.wa = dict[k];
         a.href = `https://wa.me/${WA}?text=${encodeURIComponent(dict[k])}`;
       }
+    });
+    $$('[data-i18n-aria]').forEach((el) => {
+      const k = el.dataset.i18nAria;
+      if (dict[k] !== undefined) el.setAttribute('aria-label', dict[k]);
     });
 
     const langBtn = $('#langToggle');
@@ -759,7 +729,7 @@
     }), 200);
   });
 
-  // 3f. Sistema interactivo de 6 nodos del cuerpo
+  // 3f. Sistema interactivo de 5 nodos del cuerpo
   safe(() => {
     const stage = $('#avatarStage');
     const camera = $('#avatarCamera');
@@ -950,33 +920,6 @@
         showPreview(null);
       });
     }
-  });
-
-  // 3g. Barra fija en celular (aparece tras la portada y se esconde en #contacto)
-  safe(() => {
-    const bar = $('.mobile-cta');
-    const startEl = $('[data-cta-start]') || $('.hero');
-    const endEl = $('#contacto');
-    if (!bar || !startEl || !('IntersectionObserver' in window)) return;
-    let past = false;
-    let atEnd = false;
-    const update = () => {
-      const on = past && !atEnd;
-      bar.classList.toggle('is-visible', on);
-      bar.setAttribute('aria-hidden', String(!on));
-      $$('a, button', bar).forEach((el) => { el.tabIndex = on ? 0 : -1; });
-    };
-    new IntersectionObserver(([e]) => {
-      past = !e.isIntersecting && e.boundingClientRect.top < 0;
-      update();
-    }).observe(startEl);
-    if (endEl) {
-      new IntersectionObserver(([e]) => {
-        atEnd = e.isIntersecting;
-        update();
-      }, { threshold: 0.15 }).observe(endEl);
-    }
-    update();
   });
 
   if (!hasGSAP) return;
