@@ -734,23 +734,16 @@
     if (!h.width || !h.height) return null;
     svg.setAttribute('viewBox', `0 0 ${h.width} ${h.height}`);
     const path = $('path', svg);
-    const r = 14;
     if (window.innerWidth < 860) {
-      const x1 = Math.round(a.right - a.width * 0.16 - h.left);
-      const y1 = Math.round(a.top + a.height * 0.66 - h.top);
-      const lane = Math.round(Math.min(h.width - 14, b.right - h.left - 16));
-      const x2 = Math.round(b.right - h.left - 34);
-      const y2 = Math.round(b.top - h.top);
-      const dx = Math.max(0, lane - x1);
-      if (dx < r * 2) path.setAttribute('d', `M${x1},${y1} V${y2}`);
-      else path.setAttribute('d', `M${x1},${y1} H${lane - r} Q${lane},${y1} ${lane},${y1 + r} V${y2 - r} Q${lane},${y2} ${lane - r},${y2} H${x2}`);
-    } else {
-      const x1 = Math.round(a.right - a.width * 0.14 - h.left);
-      const y1 = Math.round(a.top + a.height * 0.68 - h.top);
-      const x2 = Math.round(b.left + b.width * 0.5 - h.left);
-      const y2 = Math.round(b.top - h.top);
-      path.setAttribute('d', `M${x1},${y1} H${x2 - r} Q${x2},${y1} ${x2},${y1 + r} V${y2}`);
+      if (path) path.removeAttribute('d');
+      return null;
     }
+    const r = 14;
+    const x1 = Math.round(a.right - a.width * 0.14 - h.left);
+    const y1 = Math.round(a.top + a.height * 0.68 - h.top);
+    const x2 = Math.round(b.left + b.width * 0.5 - h.left);
+    const y2 = Math.round(b.top - h.top);
+    path.setAttribute('d', `M${x1},${y1} H${x2 - r} Q${x2},${y1} ${x2},${y1 + r} V${y2}`);
     return path;
   };
   safe(trazarCamino);

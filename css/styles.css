@@ -419,6 +419,7 @@ button,a{font:inherit;color:inherit}
   background-size:48px 48px;
 }
 .camino{
+  display:none;
   position:absolute;
   inset:0;
   width:100%;
@@ -426,6 +427,9 @@ button,a{font:inherit;color:inherit}
   pointer-events:none;
   z-index:2;
   overflow:visible;
+}
+@media (min-width:860px){
+  .camino{display:block}
 }
 .camino path{
   fill:none;
@@ -1354,9 +1358,12 @@ button,a{font:inherit;color:inherit}
   }
 }
 .footer__logo{
-  width:min(210px,56vw);
+  width:min(132px,36vw);
   height:auto;
   color:var(--ink);
+}
+@media (min-width:820px){
+  .footer__logo{width:210px}
 }
 .footer__nav{
   display:flex;
