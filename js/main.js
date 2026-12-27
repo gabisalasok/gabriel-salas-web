@@ -118,16 +118,29 @@
       'star2.desc': 'Bajamos tu operación a tierra y sumamos IA real (Gemini, ChatGPT y Claude) donde de verdad ahorra horas en atención y ventas.',
       'star2.cta': 'Ver cómo funciona Sistémico',
       'help.subTitle': '¿Necesitás algo puntual?',
-      'h1.title': 'Charlas y capacitación de IA',
-      'h1.desc': 'A medida de tu rubro, sin relleno.',
-      'h1.cta': 'Consultar por WhatsApp',
-      'h3.title': 'Webs hechas para vender',
-      'h3.desc': 'Claras en el celular y directo a tu WhatsApp.',
-      'h3.cta': 'Charlar sobre una web',
+      'sub.desc': 'Elegí el tema, escribime qué necesitás y mandalo directo a mi WhatsApp.',
+      'sub.opt1': 'Charlas',
+      'sub.opt2': 'Capacitación',
+      'sub.opt3': 'Webs',
+      'sub.opt4': 'Otro tema',
+      'sub.label': 'Contame brevemente qué necesitás',
+      'sub.ph': 'Escribime qué necesitás y mandalo por WhatsApp...',
+      'sub.cta': 'Consultar por WhatsApp →',
+      'sub.waPrefix': 'Hola Gabi, te consulto por',
+      'sub.waFallback': 'para mi negocio.',
       'proj.eyebrow': 'Trabajos',
       'proj.title': 'Lo que hago y dónde entreno.',
       'proj.lead': 'Pasá directo a verlos.',
       'proj.behance': 'Ver portfolio en Behance',
+      'exp.summary': 'Mis Experimentos',
+      'exp.tag1': 'Editor visual local',
+      'exp.t1': 'Cianotipia',
+      'exp.d1': 'Aplicá tramado (dither), ASCII y halftone a tus imágenes directo en el navegador, sin subir archivos.',
+      'exp.b1': 'Abrir app ↗',
+      'exp.tag2': 'Monitor en vivo',
+      'exp.t2': 'Monitor Río Paraguay',
+      'exp.d2': 'Monitor independiente del nivel del río Paraguay en Formosa y alertas de crecida con datos oficiales.',
+      'exp.b2': 'Abrir app ↗',
       'p1.tag': 'Web y tienda online',
       'p1.title': 'Garumar',
       'p1.desc': 'Orden de catálogo, identidad y tienda online junto al dueño.',
@@ -137,20 +150,22 @@
       'p2.desc': 'Trap y electrónica. Mi laboratorio de sonido y ritmo.',
       'p2.visit': 'Escuchar en SoundCloud',
       'story.eyebrow': 'Historia',
-      'story.title': 'DE ABAJO',
-      'story.p1': 'Soy Gabriel. Arranqué de chico, autodidacta y trabajando desde abajo.',
-      'story.p2': 'Pasé 8 años entre radio, streaming y agencias. Vi de cerca qué funciona: casi nadie falla por falta de ganas, fallan por desorden.',
+      'story.title': 'DESDE PEQUEÑO',
+      'story.p1': 'Soy Gabriel. De chico me compraron muchos libros, leía mucho y me convertí en autodidacta. Arranqué trabajando en pequeñas cosas y fui escalando.',
+      'story.p2': 'Trabajé 8 años en radio y streaming, y también en agencias internacionales, así que vi de cerca las cosas que funcionan. Casi ninguna persona falla por falta de ganas: fallan por desorden.',
       'proof.eyebrow': 'Recorrido',
       'proof.title': 'Con qué respaldo.',
-      'pr1.title': '8 años en radio y diseño',
-      'pr1.desc': 'Hablar claro, respetar tiempos y bajar ideas complejas a tierra.',
+      'pr1.title': '8 años en radio · Radio Viva 102.3',
+      'pr1.desc': 'Hablar claro, respetar tiempos y bajar ideas complejas a tierra en aire y streaming.',
+      'pr1.link': 'Visitar 1023viva.com ↗',
       'pr2.title': 'Agencia internacional · Prinomo (2024)',
       'pr2.desc': 'En 2024 trabajé en ese espacio con equipos exigentes: criterio real para separar qué suma de qué sobra.',
       'pr2.link': 'Ver prinomo.com ↗',
-      'pr3.title': 'IA todos los días',
-      'pr3.desc': 'Gemini, ChatGPT y Claude aplicados a problemas reales de negocio.',
-      'pr4.title': 'Testimonio',
-      'pr4.marker': '[TESTIMONIO REAL DE CLIENTE]',
+      'test.eyebrow': 'Recomendación',
+      'test.title': 'Lo que dicen quienes trabajaron conmigo.',
+      'test.quote': '“Trabajar con Gabriel fue una experiencia muy linda. Aparte de tener toda su predisposición para cualquier duda, estuvo en todos los detalles de la marca que quería crear. Excelente persona y profesional.”',
+      'test.author': 'Micaela Aponte',
+      'test.date': '27 de enero de 2025',
       'close.eyebrow': 'Contacto',
       'close.title': '¿Ordenamos tu negocio?',
       'close.lead': 'El primer paso es Lucidez. Miralo o escribime directo.',
@@ -241,8 +256,6 @@
       'wa.pecho': 'Hola Gabi, leí tu historia y quería charlar directo con vos.',
       'wa.manos': 'Hola Gabi, quiero aprender a usar herramientas reales de IA en mi trabajo.',
       'wa.piernas': 'Hola Gabi, quiero armar una base firme antes de automatizar mi negocio.',
-      'wa.h1': 'Hola Gabi, quería consultarte por una charla o capacitación sobre IA para mi negocio.',
-      'wa.h3': 'Hola Gabi, necesito una página web clara para que me escriban clientes.',
       'wa.close': 'Hola Gabi, recorrí tu web y quiero charlar para ordenar mi negocio con IA.',
       'wa.lucidez': 'Hola Gabriel, quiero conocer Lucidez y evaluar mi situación actual.',
       'wa.lucidezOferta': 'Hola Gabi, leí el detalle de Lucidez en tu web y quiero coordinar el diagnóstico para mi negocio.',
@@ -321,16 +334,29 @@
       'star2.desc': 'We document your routine and plug in real AI (Gemini, ChatGPT, Claude) where it saves hours across service and sales.',
       'star2.cta': 'See Sistémico',
       'help.subTitle': 'Need something specific?',
-      'h1.title': 'AI talks & team training',
-      'h1.desc': 'Tailored to your business, zero fluff.',
-      'h1.cta': 'Ask on WhatsApp',
-      'h3.title': 'Websites built to sell',
-      'h3.desc': 'Clear on mobile, straight to WhatsApp.',
-      'h3.cta': 'Talk about a site',
+      'sub.desc': 'Pick a topic, type what you need, and send it straight to my WhatsApp.',
+      'sub.opt1': 'Talks',
+      'sub.opt2': 'Training',
+      'sub.opt3': 'Websites',
+      'sub.opt4': 'Other',
+      'sub.label': 'Briefly tell me what you need',
+      'sub.ph': 'Write what you need and send it on WhatsApp...',
+      'sub.cta': 'Ask on WhatsApp →',
+      'sub.waPrefix': 'Hi Gabi, I’m reaching out about',
+      'sub.waFallback': 'for my business.',
       'proj.eyebrow': 'Work',
       'proj.title': 'What I build and where I train.',
       'proj.lead': 'Go see them yourself.',
       'proj.behance': 'See portfolio on Behance',
+      'exp.summary': 'My Experiments',
+      'exp.tag1': 'Local visual editor',
+      'exp.t1': 'Cianotipia',
+      'exp.d1': 'Apply dithering, ASCII, and halftone effects to images directly in the browser with zero uploads.',
+      'exp.b1': 'Open app ↗',
+      'exp.tag2': 'Live monitor',
+      'exp.t2': 'Paraguay River Monitor',
+      'exp.d2': 'Independent Paraguay River level and flood-risk monitor in Formosa combining official hydrological feeds.',
+      'exp.b2': 'Open app ↗',
       'p1.tag': 'Web & online store',
       'p1.title': 'Garumar',
       'p1.desc': 'Catalog cleanup, visual identity, and online store built alongside the owner.',
@@ -340,20 +366,22 @@
       'p2.desc': 'Trap & electronic music. My sound and rhythm lab.',
       'p2.visit': 'Listen on SoundCloud',
       'story.eyebrow': 'Story',
-      'story.title': 'FROM BELOW',
-      'story.p1': 'I’m Gabriel. Self-taught, started young, built from the ground up.',
-      'story.p2': 'Spent 8 years across radio, streaming, and agencies. Seen what works: almost nobody fails from lack of effort—they fail from disorder.',
+      'story.title': 'SINCE EARLY ON',
+      'story.p1': 'I’m Gabriel. Growing up I read a lot of books and taught myself along the way. I started working small jobs and kept leveling up.',
+      'story.p2': 'I spent 8 years in radio and streaming, plus international agencies, so I saw up close what actually works. Almost nobody fails from lack of drive—they fail from disorder.',
       'proof.eyebrow': 'Track record',
       'proof.title': 'What backs it up.',
-      'pr1.title': '8 years in radio & design',
-      'pr1.desc': 'Plain language, real deadlines, complex ideas made simple.',
+      'pr1.title': '8 years in radio · Radio Viva 102.3',
+      'pr1.desc': 'Clear speaking, real deadlines, and making complex ideas click on air and streaming.',
+      'pr1.link': 'Visit 1023viva.com ↗',
       'pr2.title': 'International agency · Prinomo (2024)',
       'pr2.desc': 'Worked at Prinomo in 2024 with demanding teams: real judgment on what drives results and what’s noise.',
       'pr2.link': 'Visit prinomo.com ↗',
-      'pr3.title': 'Daily AI execution',
-      'pr3.desc': 'Gemini, ChatGPT, and Claude applied to real business problems.',
-      'pr4.title': 'Testimonial',
-      'pr4.marker': '[REAL CLIENT TESTIMONIAL]',
+      'test.eyebrow': 'Recommendation',
+      'test.title': 'What people I’ve worked with say.',
+      'test.quote': '“Working with Gabriel was a great experience. Beyond always being ready to answer any question, he cared about every detail of the brand I wanted to build. Great person and true professional.”',
+      'test.author': 'Micaela Aponte',
+      'test.date': 'January 27, 2025',
       'close.eyebrow': 'Direct contact',
       'close.title': 'Ready to bring order?',
       'close.lead': 'Lucidez is step one. Check it out or message me straight.',
@@ -444,8 +472,6 @@
       'wa.pecho': 'Hi Gabi, I read your story and wanted to chat directly.',
       'wa.manos': 'Hi Gabi, I want to learn how to use real AI tools in my daily work.',
       'wa.piernas': 'Hi Gabi, I want to build a solid base before automating my business.',
-      'wa.h1': 'Hi Gabi, I wanted to ask about an AI talk or training for my business.',
-      'wa.h3': 'Hi Gabi, I need a clear website that brings real client inquiries.',
       'wa.close': 'Hi Gabi, I checked your site and want to talk about bringing order and AI into my business.',
       'wa.lucidez': 'Hi Gabriel, I want to learn about Lucidez and evaluate my current situation.',
       'wa.lucidezOferta': 'Hi Gabi, I read the Lucidez details on your site and want to schedule a diagnosis for my business.',
@@ -455,6 +481,7 @@
     }),
   });
 
+  let syncPuntualLink = null;
   let currentLang = 'es';
   const splitInstances = new Map();
 
@@ -540,6 +567,12 @@
       const k = el.dataset.i18nAria;
       if (dict[k] !== undefined) el.setAttribute('aria-label', dict[k]);
     });
+    $$('[data-i18n-ph]').forEach((el) => {
+      const k = el.dataset.i18nPh;
+      if (dict[k] !== undefined) el.setAttribute('placeholder', dict[k]);
+    });
+
+    if (typeof syncPuntualLink === 'function') syncPuntualLink();
 
     const langBtn = $('#langToggle');
     const langLabel = $('[data-lang-label]');
@@ -924,6 +957,46 @@
         showPreview(null);
       });
     }
+  });
+
+  // 3g. Consultor puntual: tema + mensaje escrito => link dinámico de WhatsApp
+  safe(() => {
+    const chips = $$('.puntual-chip');
+    const input = $('#puntualMsg');
+    const btn = $('#puntualBtn');
+    if (!chips.length || !input || !btn) return;
+
+    const buildHref = () => {
+      const dict = I18N[currentLang];
+      const active = chips.find((c) => c.getAttribute('aria-pressed') === 'true') || chips[0];
+      const topic = active ? active.textContent.trim() : '';
+      const typed = input.value.trim();
+      const body = typed
+        ? `${dict['sub.waPrefix']} ${topic}: ${typed}`
+        : `${dict['sub.waPrefix']} ${topic} ${dict['sub.waFallback']}`;
+      btn.href = `https://wa.me/${WA}?text=${encodeURIComponent(body)}`;
+    };
+
+    syncPuntualLink = buildHref;
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        buildHref();
+      });
+    });
+
+    input.addEventListener('input', buildHref);
+    buildHref();
+  });
+
+  // 3h. Recalcular ScrollTrigger al abrir o cerrar Mis Experimentos
+  safe(() => {
+    $$('.experiments-box').forEach((box) => {
+      box.addEventListener('toggle', () => {
+        if (hasGSAP && window.ScrollTrigger) ScrollTrigger.refresh();
+      });
+    });
   });
 
   if (!hasGSAP) return;

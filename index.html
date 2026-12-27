@@ -33,7 +33,7 @@
 
   <!-- Guardia no-js / js -->
   <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
-  <link rel="stylesheet" href="css/styles.css?v=20261227a" integrity="sha384-8TZWy79cqO2FEbxqMtP82pAu3zgId4MsrN4aCmWtjIsSCi6jTLrEyKO/27emGcKY">
+  <link rel="stylesheet" href="css/styles.css?v=20261227d" integrity="sha384-3cjTHKLMfRlnVxfCX1FwpF1jy3C1B2g79XIUrShzlz1xemGnzrhwuAAHooICRAWc">
 
   <!-- Datos estructurados -->
   <script type="application/ld+json">
@@ -372,36 +372,19 @@
 
         <div class="suboffer" data-reveal>
           <p class="suboffer__heading" data-i18n="help.subTitle">¿Necesitás algo puntual?</p>
-          <div class="suboffer__grid">
-            <article class="suboffer__item">
-              <div>
-                <h3 class="suboffer__title" data-i18n="h1.title">Charlas y capacitación de IA</h3>
-                <p class="suboffer__desc" data-i18n="h1.desc">A medida de tu rubro, sin relleno.</p>
-              </div>
-              <div>
-                <a class="btn btn--ghost btn--sm"
-                   data-wa="Hola Gabi, quería consultarte por una charla o capacitación sobre IA para mi negocio."
-                   data-i18n-wa="wa.h1"
-                   data-i18n="h1.cta"
-                   href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20quer%C3%ADa%20consultarte%20por%20una%20charla%20o%20capacitaci%C3%B3n%20sobre%20IA%20para%20mi%20negocio."
-                   target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
-              </div>
-            </article>
-
-            <article class="suboffer__item">
-              <div>
-                <h3 class="suboffer__title" data-i18n="h3.title">Webs hechas para vender</h3>
-                <p class="suboffer__desc" data-i18n="h3.desc">Claras en el celular y directo a tu WhatsApp.</p>
-              </div>
-              <div>
-                <a class="btn btn--ghost btn--sm"
-                   data-wa="Hola Gabi, necesito una página web clara para que me escriban clientes."
-                   data-i18n-wa="wa.h3"
-                   data-i18n="h3.cta"
-                   href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20necesito%20una%20p%C3%A1gina%20web%20clara%20para%20que%20me%20escriban%20clientes."
-                   target="_blank" rel="noopener noreferrer">Charlar sobre una web</a>
-              </div>
-            </article>
+          <p class="suboffer__desc" data-i18n="sub.desc">Elegí el tema, escribime qué necesitás y mandalo directo a mi WhatsApp.</p>
+          <div class="puntual-card">
+            <div class="puntual-chips" role="group" aria-label="Temas de consulta">
+              <button type="button" class="puntual-chip" aria-pressed="true" data-i18n="sub.opt1">Charlas</button>
+              <button type="button" class="puntual-chip" aria-pressed="false" data-i18n="sub.opt2">Capacitación</button>
+              <button type="button" class="puntual-chip" aria-pressed="false" data-i18n="sub.opt3">Webs</button>
+              <button type="button" class="puntual-chip" aria-pressed="false" data-i18n="sub.opt4">Otro tema</button>
+            </div>
+            <div class="puntual-row">
+              <label for="puntualMsg" class="sr-only" data-i18n="sub.label">Contame brevemente qué necesitás</label>
+              <input id="puntualMsg" type="text" class="puntual-input" maxlength="260" data-i18n-ph="sub.ph" placeholder="Escribime qué necesitás y mandalo por WhatsApp...">
+              <a id="puntualBtn" class="btn btn--primary" href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20te%20consulto%20por%20Charlas%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" data-i18n="sub.cta">Consultar por WhatsApp →</a>
+            </div>
           </div>
         </div>
       </div>
@@ -450,6 +433,33 @@
         </div>
 
         <div class="projects-more" data-reveal>
+          <details class="experiments-box">
+            <summary class="experiments-toggle" data-i18n="exp.summary">Mis Experimentos</summary>
+            <div class="experiments-list">
+              <article class="experiment-item">
+                <div>
+                  <span class="experiment-item__tag" data-i18n="exp.tag1">Editor visual local</span>
+                  <h3 class="experiment-item__title" data-i18n="exp.t1">Cianotipia</h3>
+                  <p class="experiment-item__desc" data-i18n="exp.d1">Aplicá tramado (dither), ASCII y halftone a tus imágenes directo en el navegador, sin subir archivos.</p>
+                </div>
+                <div>
+                  <a class="btn btn--primary btn--sm" href="https://gabisalasok.github.io/cianotipia/" target="_blank" rel="noopener noreferrer" data-i18n="exp.b1">Abrir app ↗</a>
+                </div>
+              </article>
+
+              <article class="experiment-item">
+                <div>
+                  <span class="experiment-item__tag" data-i18n="exp.tag2">Monitor en vivo</span>
+                  <h3 class="experiment-item__title" data-i18n="exp.t2">Monitor Río Paraguay</h3>
+                  <p class="experiment-item__desc" data-i18n="exp.d2">Monitor independiente del nivel del río Paraguay en Formosa y alertas de crecida con datos oficiales.</p>
+                </div>
+                <div>
+                  <a class="btn btn--primary btn--sm" href="https://gabisalasok.github.io/flood/" target="_blank" rel="noopener noreferrer" data-i18n="exp.b2">Abrir app ↗</a>
+                </div>
+              </article>
+            </div>
+          </details>
+
           <a class="btn btn--ghost" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer" data-i18n="proj.behance">Ver portfolio en Behance</a>
         </div>
       </div>
@@ -461,12 +471,12 @@
       <div class="wrap story-wrap">
         <div>
           <p class="sec__eyebrow" data-reveal data-i18n="story.eyebrow">Historia</p>
-          <h2 class="story-outline" id="titulo-historia" data-lit data-i18n="story.title">DE ABAJO</h2>
+          <h2 class="story-outline" id="titulo-historia" data-lit data-i18n="story.title">DESDE PEQUEÑO</h2>
         </div>
 
         <div class="story-copy" data-reveal>
-          <p data-i18n="story.p1">Soy Gabriel. Arranqué de chico, autodidacta y trabajando desde abajo.</p>
-          <p data-i18n="story.p2">Pasé 8 años entre radio, streaming y agencias. Vi de cerca qué funciona: casi nadie falla por falta de ganas, fallan por desorden.</p>
+          <p data-i18n="story.p1">Soy Gabriel. De chico me compraron muchos libros, leía mucho y me convertí en autodidacta. Arranqué trabajando en pequeñas cosas y fui escalando.</p>
+          <p data-i18n="story.p2">Trabajé 8 años en radio y streaming, y también en agencias internacionales, así que vi de cerca las cosas que funcionan. Casi ninguna persona falla por falta de ganas: fallan por desorden.</p>
         </div>
       </div>
     </section>
@@ -484,26 +494,36 @@
 
         <div class="proof-grid">
           <div class="proof-item" data-reveal>
-            <h3 class="proof-item__title" data-i18n="pr1.title">8 años en radio y diseño</h3>
-            <p class="proof-item__desc" data-i18n="pr1.desc">Hablar claro, respetar tiempos y bajar ideas complejas a tierra.</p>
+            <h3 class="proof-item__title" data-i18n="pr1.title">8 años en radio · Radio Viva 102.3</h3>
+            <p class="proof-item__desc" data-i18n="pr1.desc">Hablar claro, respetar tiempos y bajar ideas complejas a tierra en aire y streaming.</p>
+            <p class="proof-item__link-wrap"><a class="proof-item__link" href="https://www.1023viva.com" target="_blank" rel="noopener noreferrer" data-i18n="pr1.link">Visitar 1023viva.com ↗</a></p>
           </div>
           <div class="proof-item" data-reveal>
             <h3 class="proof-item__title" data-i18n="pr2.title">Agencia internacional · Prinomo (2024)</h3>
             <p class="proof-item__desc" data-i18n="pr2.desc">En 2024 trabajé en ese espacio con equipos exigentes: criterio real para separar qué suma de qué sobra.</p>
             <p class="proof-item__link-wrap"><a class="proof-item__link" href="https://www.prinomo.com" target="_blank" rel="noopener noreferrer" data-i18n="pr2.link">Ver prinomo.com ↗</a></p>
           </div>
-          <div class="proof-item" data-reveal>
-            <h3 class="proof-item__title" data-i18n="pr3.title">IA todos los días</h3>
-            <p class="proof-item__desc" data-i18n="pr3.desc">Gemini, ChatGPT y Claude aplicados a problemas reales de negocio.</p>
-          </div>
-          <div class="proof-item" data-reveal>
-            <h3 class="proof-item__title" data-i18n="pr4.title">Testimonio</h3>
-            <p class="proof-item__desc"><mark class="marker" data-i18n="pr4.marker">[TESTIMONIO REAL DE CLIENTE]</mark></p>
-          </div>
         </div>
       </div>
     </section>
     <!-- ===== FIN Recorrido y respaldo ===== -->
+
+    <!-- ===== INICIO Testimonio ===== -->
+    <section class="sec" id="testimonio" aria-labelledby="titulo-testimonio">
+      <div class="wrap">
+        <p class="sec__eyebrow" data-reveal data-i18n="test.eyebrow">Recomendación</p>
+        <h2 class="sec__title" id="titulo-testimonio" data-split data-i18n="test.title">Lo que dicen quienes trabajaron conmigo.</h2>
+
+        <div class="testimonial-card" data-reveal>
+          <blockquote class="testimonial-card__quote" data-i18n="test.quote">“Trabajar con Gabriel fue una experiencia muy linda. Aparte de tener toda su predisposición para cualquier duda, estuvo en todos los detalles de la marca que quería crear. Excelente persona y profesional.”</blockquote>
+          <footer class="testimonial-card__meta">
+            <span class="testimonial-card__author" data-i18n="test.author">Micaela Aponte</span>
+            <span data-i18n="test.date">27 de enero de 2025</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+    <!-- ===== FIN Testimonio ===== -->
 
     <!-- ===== INICIO Cierre directo ===== -->
     <section class="sec closing" id="contacto" aria-labelledby="titulo-contacto">
@@ -610,6 +630,6 @@
   <script src="vendor/ScrollTrigger.min.js" defer integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh"></script>
   <script src="vendor/SplitText.min.js" defer integrity="sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q"></script>
   <script src="vendor/lenis.min.js" defer integrity="sha384-v5v9TZe0Qv8TraZzfqnGlZgHEUpkRhdqVkaWUkI6+BIsJOU0WxUuNx4/f6KcSCUK"></script>
-  <script src="js/main.js?v=20261227a" defer integrity="sha384-gi2n0QslcK9UU2tDpWBCKbq7qgLikdH3bNNEzoee0RwvdhjkY18KhZRtHwcQk3UB"></script>
+  <script src="js/main.js?v=20261227b" defer integrity="sha384-sD8LAKpvegTfna07i88MzL46EAsZFul8RkNkabR7gpKBunUZbWDv249VJNqz5MC6"></script>
 </body>
 </html>
