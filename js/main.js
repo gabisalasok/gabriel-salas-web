@@ -110,24 +110,13 @@
       'star1.pill': 'Empezá por acá',
       'star1.title': 'Claridad antes de gastar tiempo o plata.',
       'star1.desc': 'Si tu negocio se frena cuando no estás, el 80% sigue atrapado en tu cabeza.',
-      'star1.desc2': 'Nos sentamos 1 a 1 y te llevás una hoja concreta: el cuello de botella real, 3 arreglos en orden y seguimiento a los 15 días.',
+      'star1.desc2': 'Nos sentamos 1 a 1, te llevás tu mapa de prioridades e IA aplicada hoy y nos vemos a los 15 días para revisar avances.',
       'star1.cta': 'Quiero ver Lucidez',
       'star2.tag': '02 · SISTÉMICO',
       'star2.pill': 'Paso 2 · Sistema',
       'star2.title': 'Que no dependa 100% de vos.',
       'star2.desc': 'Bajamos tu operación a tierra y sumamos IA real (Gemini, ChatGPT y Claude) donde de verdad ahorra horas en atención y ventas.',
       'star2.cta': 'Ver cómo funciona Sistémico',
-      'help.subTitle': '¿Necesitás algo puntual?',
-      'sub.desc': 'Elegí el tema, escribime qué necesitás y mandalo directo a mi WhatsApp.',
-      'sub.opt1': 'Charlas',
-      'sub.opt2': 'Capacitación',
-      'sub.opt3': 'Webs',
-      'sub.opt4': 'Otro tema',
-      'sub.label': 'Contame brevemente qué necesitás',
-      'sub.ph': 'Escribime qué necesitás y mandalo por WhatsApp...',
-      'sub.cta': 'Consultar por WhatsApp →',
-      'sub.waPrefix': 'Hola Gabi, te consulto por',
-      'sub.waFallback': 'para mi negocio.',
       'proj.eyebrow': 'Trabajos',
       'proj.title': 'Lo que hago y dónde entreno.',
       'proj.lead': 'Pasá directo a verlos.',
@@ -172,29 +161,29 @@
       'close.cta': 'Ir a Lucidez',
       'close.secondary': 'Prefiero escribirte por WhatsApp',
       'luc.eyebrow': 'Paso 01 · Diagnóstico 1 a 1',
-      'luc.lead': 'Si hacés mucho, apagás incendios todo el día y avanzás poco, primero necesitás claridad.',
+      'luc.lead': 'Si hacés mucho, apagás incendios todo el día y sentís que la IA avanza más rápido que tu equipo, primero necesitás claridad.',
       'luc.heroCta': 'Hablar por WhatsApp →',
       'luc.prob.eyebrow': 'El problema real',
       'luc.prob.title': 'Primero ordenamos. Después tocamos herramientas.',
-      'luc.prob.desc': 'La tecnología no arregla un negocio desordenado: solo hace el lío más rápido. Acá frenamos la pelota, miramos tu operación sin filtros y definimos exactamente qué necesita tu negocio antes de gastar tiempo o plata.',
+      'luc.prob.desc': 'La tecnología no arregla un negocio desordenado: solo hace el lío más rápido. Acá frenamos la pelota, miramos tu operación sin filtros y ordenamos lo que hace falta para que recuperes tiempo real y puedas ser más vos mismo.',
       'luc.how.eyebrow': 'Cómo funciona',
       'luc.how.title': 'Cómo funciona',
       'luc.s1.title': 'Revisión real',
       'luc.s1.desc': 'Miramos cómo trabajás hoy, qué decisiones tomás por inercia y dónde se te están yendo las horas.',
       'luc.s2.title': 'Dónde se traba',
       'luc.s2.desc': 'Detectamos qué tareas repetís de más, qué herramientas no se hablan entre sí y qué depende solo de tu memoria.',
-      'luc.s3.title': 'Plan concreto',
-      'luc.s3.desc': 'Definimos la causa real del freno y el orden exacto de lo que tenés que arreglar.',
+      'luc.s3.title': 'Plan concreto e IA real',
+      'luc.s3.desc': 'Definimos qué arreglar primero, qué herramientas de IA podés usar directo en tu computadora sin gastos de más y qué habilidades priorizar hoy.',
       'luc.del.eyebrow': 'Qué te llevás en la mano',
       'luc.del.title': 'Un diagnóstico claro y accionable.',
       'luc.d1.title': 'Qué cortar en 48 hs',
       'luc.d1.desc': 'Qué tareas, apps y rutinas eliminar esta misma semana para frenar la fuga de tiempo.',
-      'luc.d2.title': 'Hoja única de prioridades',
-      'luc.d2.desc': 'El cuello de botella real, los 3 arreglos en orden y qué NO tocar todavía.',
-      'luc.d3.title': 'Plan paso a paso',
-      'luc.d3.desc': 'Tuyo y sin ataduras. Lo ejecutás con tu equipo o lo usás de base para pasar a Sistémico.',
+      'luc.d2.title': 'Mapa actualizado de IA hoy',
+      'luc.d2.desc': 'Salís actualizado: qué sirve hoy en inteligencia artificial, cómo aplicarlo en tu trabajo y qué trabas reales vas a tener que atravesar.',
+      'luc.d3.title': 'Hoja única y plan sin ataduras',
+      'luc.d3.desc': 'Tu cuello de botella real, 3 arreglos en orden para recuperar horas y ser más vos mismo. Tuyo para ejecutar solo o seguir conmigo.',
       'luc.d4.title': 'Revisión a los 15 días',
-      'luc.d4.desc': 'Nos volvemos a juntar para revisar qué destrabaste.',
+      'luc.d4.desc': 'Nos volvemos a juntar a los 15 días para revisar qué destrabaste y ajustar el rumbo.',
       'luc.fit.eyebrow': 'Para quién es / Para quién NO',
       'luc.fit.title': 'Criterio claro antes de empezar.',
       'luc.fit.yesLabel': 'Es para vos si',
@@ -204,7 +193,7 @@
       'luc.terms.eyebrow': 'Precio y condiciones',
       'luc.terms.title': 'Inversión y condiciones.',
       'luc.t1.dt': 'Inversión única',
-      'luc.t1.note': '(se abona al reservar fecha).',
+      'luc.t1.note': '(se abona al reservar fecha · puerta de entrada para trabajar juntos).',
       'luc.t2.dt': 'Sin ataduras',
       'luc.t2.dd': 'El plan es tuyo. Podés implementarlo por tu cuenta o seguir conmigo.',
       'luc.t3.dt': 'Crédito a favor',
@@ -326,24 +315,13 @@
       'star1.pill': 'Start here',
       'star1.title': 'Clarity before spending time or money.',
       'star1.desc': 'If your business stalls without you, 80% is still stuck in your head.',
-      'star1.desc2': 'We sit down 1-on-1 and you leave with one concrete page: the real bottleneck, 3 fixes in order, and a 15-day check-in.',
+      'star1.desc2': 'We meet 1-on-1, you leave with your priority map and real AI setup for today, plus a 15-day check-in.',
       'star1.cta': 'See Lucidez',
       'star2.tag': '02 · SISTÉMICO',
       'star2.pill': 'Step 2 · System',
       'star2.title': 'Stop depending 100% on you.',
       'star2.desc': 'We document your routine and plug in real AI (Gemini, ChatGPT, Claude) where it saves hours across service and sales.',
       'star2.cta': 'See Sistémico',
-      'help.subTitle': 'Need something specific?',
-      'sub.desc': 'Pick a topic, type what you need, and send it straight to my WhatsApp.',
-      'sub.opt1': 'Talks',
-      'sub.opt2': 'Training',
-      'sub.opt3': 'Websites',
-      'sub.opt4': 'Other',
-      'sub.label': 'Briefly tell me what you need',
-      'sub.ph': 'Write what you need and send it on WhatsApp...',
-      'sub.cta': 'Ask on WhatsApp →',
-      'sub.waPrefix': 'Hi Gabi, I’m reaching out about',
-      'sub.waFallback': 'for my business.',
       'proj.eyebrow': 'Work',
       'proj.title': 'What I build and where I train.',
       'proj.lead': 'Go see them yourself.',
@@ -388,29 +366,29 @@
       'close.cta': 'Go to Lucidez',
       'close.secondary': 'I prefer WhatsApp',
       'luc.eyebrow': 'Step 01 · 1-on-1 Diagnosis',
-      'luc.lead': 'If you stay busy all day putting out fires and still move slowly, clarity comes first.',
+      'luc.lead': 'If you put out fires all day and feel AI moving faster than your operation, clarity comes first.',
       'luc.heroCta': 'Chat on WhatsApp →',
       'luc.prob.eyebrow': 'The real issue',
       'luc.prob.title': 'Order first. Software second.',
-      'luc.prob.desc': 'Tech cannot fix a disordered operation—it just speeds up the mess. Here we slow down, audit your business with zero filters, and define exactly what it needs before spending time or money.',
+      'luc.prob.desc': 'Tech cannot fix a disordered operation—it just speeds up the mess. Here we slow down, audit your operation with zero filters, and fix what is needed so you win back real hours to be yourself outside work.',
       'luc.how.eyebrow': 'How it works',
       'luc.how.title': 'How it works',
       'luc.s1.title': 'Real review',
       'luc.s1.desc': 'We look at how you operate today, which decisions run on autopilot, and where hours leak.',
       'luc.s2.title': 'Where it stalls',
       'luc.s2.desc': 'We spot repeated tasks, disconnected tools, and everything living strictly in your head.',
-      'luc.s3.title': 'Concrete plan',
-      'luc.s3.desc': 'We define the root bottleneck and the exact sequence to fix it.',
+      'luc.s3.title': 'Concrete plan & real AI',
+      'luc.s3.desc': 'We define what to fix first, which AI tools run directly on your computer without bloated costs, and which skills to prioritize right now.',
       'luc.del.eyebrow': 'What you walk away with',
       'luc.del.title': 'Clear diagnosis. Actionable plan.',
       'luc.d1.title': 'What to cut in 48 hrs',
       'luc.d1.desc': 'Which tasks, apps, and habits to drop this week to stop losing time.',
-      'luc.d2.title': 'One-page priority sheet',
-      'luc.d2.desc': 'The real bottleneck, the top 3 fixes in order, and what NOT to touch yet.',
-      'luc.d3.title': 'Step-by-step plan',
-      'luc.d3.desc': 'Yours with zero strings attached. Execute it internally or use it to move into Sistémico.',
+      'luc.d2.title': 'Today’s AI landscape',
+      'luc.d2.desc': 'You walk out up to speed: what actually works in AI today, how to apply it to your work, and which real bottlenecks you need to cross.',
+      'luc.d3.title': 'One-page plan, zero lock-in',
+      'luc.d3.desc': 'Your real bottleneck, 3 fixes in order to win back free hours for yourself. Yours to run alone or continue with me.',
       'luc.d4.title': '15-day check-in',
-      'luc.d4.desc': 'We meet again after 15 days to review what you unlocked.',
+      'luc.d4.desc': 'We meet again in 15 days to review what you unlocked and adjust course.',
       'luc.fit.eyebrow': 'Who it’s for / Not for',
       'luc.fit.title': 'Clear fit before starting.',
       'luc.fit.yesLabel': 'For you if',
@@ -420,7 +398,7 @@
       'luc.terms.eyebrow': 'Pricing & terms',
       'luc.terms.title': 'Investment & terms.',
       'luc.t1.dt': 'One-time fee',
-      'luc.t1.note': '(paid upon booking your session).',
+      'luc.t1.note': '(paid upon booking · our starting point to work together).',
       'luc.t2.dt': 'Zero lock-in',
       'luc.t2.dd': 'The plan is yours. Implement it on your own or continue with me.',
       'luc.t3.dt': 'Credit toward Step 2',
@@ -481,7 +459,6 @@
     }),
   });
 
-  let syncPuntualLink = null;
   let currentLang = 'es';
   const splitInstances = new Map();
 
@@ -567,12 +544,6 @@
       const k = el.dataset.i18nAria;
       if (dict[k] !== undefined) el.setAttribute('aria-label', dict[k]);
     });
-    $$('[data-i18n-ph]').forEach((el) => {
-      const k = el.dataset.i18nPh;
-      if (dict[k] !== undefined) el.setAttribute('placeholder', dict[k]);
-    });
-
-    if (typeof syncPuntualLink === 'function') syncPuntualLink();
 
     const langBtn = $('#langToggle');
     const langLabel = $('[data-lang-label]');
@@ -952,38 +923,7 @@
     }
   });
 
-  // 3g. Consultor puntual: tema + mensaje escrito => link dinámico de WhatsApp
-  safe(() => {
-    const chips = $$('.puntual-chip');
-    const input = $('#puntualMsg');
-    const btn = $('#puntualBtn');
-    if (!chips.length || !input || !btn) return;
-
-    const buildHref = () => {
-      const dict = I18N[currentLang];
-      const active = chips.find((c) => c.getAttribute('aria-pressed') === 'true') || chips[0];
-      const topic = active ? active.textContent.trim() : '';
-      const typed = input.value.trim();
-      const body = typed
-        ? `${dict['sub.waPrefix']} ${topic}: ${typed}`
-        : `${dict['sub.waPrefix']} ${topic} ${dict['sub.waFallback']}`;
-      btn.href = `https://wa.me/${WA}?text=${encodeURIComponent(body)}`;
-    };
-
-    syncPuntualLink = buildHref;
-
-    chips.forEach((chip) => {
-      chip.addEventListener('click', () => {
-        chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-        buildHref();
-      });
-    });
-
-    input.addEventListener('input', buildHref);
-    buildHref();
-  });
-
-  // 3h. Recalcular ScrollTrigger al abrir o cerrar Mis Experimentos
+  // 3g. Recalcular ScrollTrigger al abrir o cerrar Mis Experimentos
   safe(() => {
     $$('.experiments-box').forEach((box) => {
       box.addEventListener('toggle', () => {
