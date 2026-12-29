@@ -81,7 +81,7 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 
 ## 7. Capa de seguridad y rendimiento aplicada
 
-- **Content Security Policy (CSP):** `<meta http-equiv="Content-Security-Policy">` estricta sin `'unsafe-inline'` ni `'unsafe-eval'` (`script-src 'self'` + hash SHA-256 del script guardia, `style-src 'self'`, `connect-src 'self' https://api.country.is`, `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`).
+- **Content Security Policy (CSP):** `<meta http-equiv="Content-Security-Policy">` estricta sin `'unsafe-inline'` ni `'unsafe-eval'` (`script-src 'self'` + hashes SHA-256 del script guardia y `dataLayer` de GTM `GTM-T6MJB48R` + orígenes de `googletagmanager.com`/`google-analytics.com`, `style-src 'self'`, `connect-src 'self' https://api.country.is` y endpoints de Google Analytics/GTM, `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`).
 - **Integridad de subrecursos (SRI):** `integrity="sha384-..."` en `css/styles.css`, los 4 scripts de `vendor/` y `js/main.js` (protegido contra saltos CRLF mediante `.gitattributes`).
 - **Control de origen y enlaces externos:** `meta referrer` (`strict-origin-when-cross-origin`) y `rel="noopener noreferrer"` en los enlaces salientes; detección IP con `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`, timeout y validación de formato ISO.
 - **Límites propios de GitHub Pages (por diseño):** GitHub Pages incluye HTTPS/HSTS (`max-age=31556952`) y `robots.txt`/`security.txt`; cabeceras HTTP exclusivas de servidor como `X-Frame-Options` / `frame-ancestors`, `X-Content-Type-Options: nosniff` o `Permissions-Policy` requieren proxy o CDN propio delante de un dominio personalizado.
