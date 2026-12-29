@@ -150,8 +150,12 @@
       'pr2.title': 'Agencia internacional · Prinomo (2024)',
       'pr2.desc': 'En 2024 trabajé en ese espacio con equipos exigentes: criterio real para separar qué suma de qué sobra.',
       'pr2.link': 'Ver prinomo.com ↗',
-      'test.eyebrow': 'Recomendación',
+      'test.eyebrow': 'Recomendaciones',
       'test.title': 'Lo que dicen quienes trabajaron conmigo.',
+      'test.viewShot': 'Ver captura real',
+      'test2.quote': '“Siempre fue diligente, atento, profesional y dispuesto a dar la milla extra. Se reunió desde el día uno, nos explicó el cuaderno de marca, acogió a Garumar con mucho cariño y entendió a la perfección todo lo que queríamos comunicar. Tiene un talento extraordinario en diseño gráfico, UX/UI y herramientas de IA y web.”',
+      'test2.author': 'Gabriel Jiménez',
+      'test2.meta': 'Garumar · Identidad, UX/UI y tienda online',
       'test.quote': '“Trabajar con Gabriel fue una experiencia muy linda. Aparte de tener toda su predisposición para cualquier duda, estuvo en todos los detalles de la marca que quería crear. Excelente persona y profesional.”',
       'test.author': 'Micaela Aponte',
       'test.date': '27 de enero de 2025',
@@ -356,8 +360,12 @@
       'pr2.title': 'International agency · Prinomo (2024)',
       'pr2.desc': 'Worked at Prinomo in 2024 with demanding teams: real judgment on what drives results and what’s noise.',
       'pr2.link': 'Visit prinomo.com ↗',
-      'test.eyebrow': 'Recommendation',
+      'test.eyebrow': 'Recommendations',
       'test.title': 'What people I’ve worked with say.',
+      'test.viewShot': 'View original screenshot',
+      'test2.quote': '“He was always diligent, attentive, professional, and willing to go the extra mile. He met from day one, walked us through the brand book, embraced Garumar with real care, and understood everything we wanted to communicate. Extraordinary talent in graphic design, UX/UI, AI tools, and web.”',
+      'test2.author': 'Gabriel Jiménez',
+      'test2.meta': 'Garumar · Brand identity, UX/UI & online store',
       'test.quote': '“Working with Gabriel was a great experience. Beyond always being ready to answer any question, he cared about every detail of the brand I wanted to build. Great person and true professional.”',
       'test.author': 'Micaela Aponte',
       'test.date': 'January 27, 2025',
@@ -925,9 +933,9 @@
     }
   });
 
-  // 3g. Recalcular ScrollTrigger al abrir o cerrar Mis Experimentos
+  // 3g. Recalcular ScrollTrigger al abrir o cerrar desplegables
   safe(() => {
-    $$('.experiments-box').forEach((box) => {
+    $$('.experiments-box, .testimonial-shot').forEach((box) => {
       box.addEventListener('toggle', () => {
         if (hasGSAP && window.ScrollTrigger) ScrollTrigger.refresh();
       });

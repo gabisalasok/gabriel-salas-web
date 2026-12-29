@@ -1184,13 +1184,21 @@ button,a{font:inherit;color:inherit}
 .trazo-line line{fill:none;stroke:var(--brand-text);stroke-width:2;stroke-linecap:round}
 
 /* ===== 6b. TESTIMONIO / RECOMENDACIÓN ===== */
+.testimonial-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:18px;
+  align-items:start;
+}
+@media (min-width:860px){
+  .testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+}
 .testimonial-card{
   margin:0;
   margin-inline:0;
   display:grid;
-  gap:18px;
-  max-width:780px;
-  padding:clamp(24px,4vw,36px);
+  gap:16px;
+  padding:clamp(22px,3.6vw,32px);
   border-radius:var(--r-lg);
   background:var(--surface);
   border:1px solid var(--line);
@@ -1199,7 +1207,7 @@ button,a{font:inherit;color:inherit}
 .testimonial-card__quote{
   margin:0;
   margin-inline:0;
-  font-size:clamp(1.06rem,2.2vw,1.25rem);
+  font-size:clamp(1rem,1.9vw,1.12rem);
   line-height:1.58;
   color:var(--ink);
 }
@@ -1212,6 +1220,49 @@ button,a{font:inherit;color:inherit}
   color:var(--muted);
 }
 .testimonial-card__author{font-weight:700;color:var(--ink)}
+.testimonial-shot{
+  border-radius:var(--r-md);
+  border:1px solid var(--line);
+  background:var(--bg);
+  overflow:hidden;
+}
+.testimonial-shot__toggle{
+  list-style:none;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  min-height:44px;
+  padding:10px 16px;
+  cursor:pointer;
+  font-size:.86rem;
+  font-weight:700;
+  color:var(--brand-text);
+  transition:background-color var(--t-hover) var(--ease);
+}
+.testimonial-shot__toggle::-webkit-details-marker{display:none}
+.testimonial-shot__toggle::after{
+  content:"+";
+  font-size:1.18rem;
+  font-weight:700;
+  line-height:1;
+}
+.testimonial-shot[open] .testimonial-shot__toggle::after{content:"–"}
+@media (hover:hover){
+  .testimonial-shot__toggle:hover{background:color-mix(in srgb,var(--surface) 60%,transparent)}
+}
+.testimonial-shot__toggle:focus-visible{outline:2px solid var(--brand-text);outline-offset:-2px}
+.testimonial-shot__frame{
+  padding:12px;
+  border-top:1px solid var(--line);
+  background:#131316;
+}
+.testimonial-shot__frame img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:var(--r-sm);
+}
 
 /* ===== 7. CIERRE DIRECTO ===== */
 .closing{
