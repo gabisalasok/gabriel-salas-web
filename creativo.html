@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="es-AR" class="no-js" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xMEne5xSNlgeOligOATNEvyFpyN5H3HG/E/qDyG8S5Y=' 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw=' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://api.country.is https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6MJB48R"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <title>Creativo | Laboratorio, música y experimentos — Gabriel Salas</title>
+  <meta name="description" content="Archivo creativo de Gabriel Salas: sistema interactivo, experimentos en navegador, música (Jibril), historia y recomendaciones.">
+  <link rel="canonical" href="https://gabisalasok.github.io/gabriel-salas-web/creativo">
+  <meta name="theme-color" content="#0B0B0E">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Creativo | Laboratorio, música y experimentos — Gabriel Salas">
+  <meta property="og:description" content="Lo creativo, experimental y personal de Gabriel Salas: sistema de 5 nodos, apps propias, música e historia.">
+  <meta property="og:image" content="https://gabisalasok.github.io/gabriel-salas-web/img/og-imagen.jpg">
+  <meta property="og:url" content="https://gabisalasok.github.io/gabriel-salas-web/creativo">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Íconos -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Fuentes Satoshi precargadas -->
+  <link rel="preload" as="font" type="font/otf" href="fonts/Satoshi-Black.otf" crossorigin>
+  <link rel="preload" as="font" type="font/otf" href="fonts/Satoshi-Bold.otf" crossorigin>
+  <link rel="preload" as="font" type="font/otf" href="fonts/Satoshi-Regular.otf" crossorigin>
+
+  <!-- Guardia no-js / js -->
+  <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
+  <link rel="stylesheet" href="css/styles.css?v=20261230d" integrity="sha384-0ecsGFoONx1AH0ECG7h4e1M39bZZNUSz6rUxYRmhCiWujTsGZzWa8AXoefRlyJdZ">
+</head>
+<body data-page="creativo">
+  <a class="skip-link" href="#contenido" data-i18n="nav.skip">Ir al contenido principal</a>
+
+  <!-- Sprite oficial en curvas -->
+  <svg class="sr-sprite" width="0" height="0" aria-hidden="true">
+    <defs>
+      <path id="gs-iso" d="M548.57,171.43h-68.57c-28.4,0-51.43,23.03-51.43,51.43v34.46c-.09,48.34-39.66,85.46-85.55,85.54h-34.45c-28.4,0-51.43-23.02-51.43-51.43v-68.57c0-28.4,23.03-51.43,51.43-51.43h68.57c28.4,0,51.43-23.02,51.43-51.43V51.43c0-28.4-23.02-51.43-51.43-51.43h-108.95C133.89,0,13.96,98.19,1.21,231.88c-14.63,153.37,105.59,282.4,255.94,282.4h120c28.4,0,51.43-23.03,51.43-51.43v-34.36c.04-43.99,34.14-85.64,85.72-85.64h34.28c28.4,0,51.43-23.02,51.43-51.43v-68.57c0-28.4-23.02-51.43-51.43-51.43"/>
+      <g id="gs-wordmark-compact">
+        <g transform="translate(8,8) scale(0.84)">
+          <path d="M375.64,117.39h-46.96c-19.45,0-35.22,15.77-35.22,35.22v23.59c-.06,33.1-27.15,58.52-58.58,58.58h-23.59c-19.45,0-35.22-15.77-35.22-35.22v-46.95c0-19.45,15.77-35.22,35.22-35.22h46.96c19.45,0,35.22-15.77,35.22-35.22v-46.95c0-19.45-15.77-35.22-35.22-35.22h-74.6C91.68,0,9.56,67.24.83,158.78c-10.01,105.02,72.3,193.38,175.25,193.38h82.17c19.45,0,35.22-15.77,35.22-35.22v-23.53c.03-30.13,23.38-58.64,58.7-58.64h23.48c19.45,0,35.22-15.77,35.22-35.22v-46.95c0-19.45-15.77-35.22-35.22-35.22"/>
+        </g>
+        <g transform="translate(-76,34) scale(1.04)">
+          <path d="M491.04,121.53c0,20.68,11.66,30.95,28.04,30.95s24.43-9.16,25.4-19.85h-27.21v-19.71h48.3v58.99h-19.29l-1.25-9.3c-5.55,6.52-16.66,10.83-28.87,10.83-28.73,0-48.86-21.1-48.86-52.61s20.68-53.3,52.47-53.3c24.57,0,43.45,14.44,45.81,36.64h-23.6c-2.64-10.83-12.08-15.55-22.76-15.55-18.6,0-28.18,13.05-28.18,32.9Z"/>
+          <path d="M573.06,151.51c0-12.77,9.02-20.68,25.68-21.93l19.43-1.53v-1.11c0-6.8-4.16-10.41-11.8-10.41-9.02,0-13.88,3.47-13.88,9.72h-17.77c0-15.68,12.91-25.96,32.76-25.96s31.51,11.24,31.51,31.09v40.53h-18.88l-1.39-9.16c-2.22,6.39-11.38,10.97-21.79,10.97-14.71,0-23.87-8.61-23.87-22.21ZM618.31,145.96v-3.75l-10.83.97c-9.3.83-12.63,2.91-12.63,7.36,0,5,3.05,7.36,9.58,7.36,8.19,0,13.88-4.03,13.88-11.94Z"/>
+          <path d="M648.71,171.91v-104.66h21.38v43.31c4.16-6.25,13.33-10.41,23.32-10.41,19.43,0,31.79,15.13,31.79,37.75s-13.74,35.81-33.45,35.81c-9.72,0-18.04-4.3-21.79-10.69l-1.11,8.88h-20.13ZM687.15,154.14c10.13,0,16.52-7.08,16.52-17.35s-6.39-17.35-16.52-17.35-16.93,6.94-16.93,17.35,6.94,17.35,16.93,17.35Z"/>
+          <path d="M779.73,122.64h-6.8c-12.21,0-19.57,5.41-19.57,19.15v30.12h-21.38v-69.26h20.13l1.11,10.27c2.92-6.8,9.02-11.38,18.32-11.38,2.5,0,5.27.28,8.19.97v20.13Z"/>
+          <path d="M784.72,79.47c0-6.8,5.41-12.08,12.21-12.08s12.08,5.28,12.08,12.08-5.41,12.21-12.08,12.21-12.21-5.41-12.21-12.21ZM786.39,102.51h21.38v69.4h-21.38v-69.4Z"/>
+          <path d="M813.18,137.07c0-21.65,14.57-36.78,35.53-36.78s35.39,14.3,35.39,36.92v5.41l-50.39.28c1.25,9.16,6.39,13.46,15.82,13.46,8.05,0,13.74-2.91,15.27-7.91h19.57c-2.5,15.41-16.24,25.26-35.26,25.26-20.96,0-35.95-15.27-35.95-36.64ZM834,129.71h28.87c0-7.36-5.41-12.08-14.02-12.08s-13.19,3.75-14.85,12.08Z"/>
+          <path d="M891.18,171.91v-104.66h21.38v104.66h-21.38Z"/>
+          <path d="M989.03,67.25c22.07,0,35.95,12.21,35.95,31.65h-22.35c0-7.22-5.41-11.66-13.88-11.66-9.16,0-14.99,4.16-14.99,10.97,0,6.25,3.19,9.3,10.41,10.83l15.41,3.19c18.32,3.75,27.07,12.49,27.07,28.73,0,19.85-15.55,32.76-39.14,32.76s-37.75-12.35-37.75-31.65h22.35c0,7.5,5.55,11.66,15.55,11.66s16.52-4.03,16.52-10.55c0-5.69-2.64-8.61-9.44-9.99l-15.68-3.19c-18.32-3.75-27.76-14.16-27.76-30.95,0-18.6,15.68-31.79,37.75-31.79Z"/>
+          <path d="M1030.38,151.51c0-12.77,9.02-20.68,25.68-21.93l19.43-1.53v-1.11c0-6.8-4.16-10.41-11.8-10.41-9.02,0-13.88,3.47-13.88,9.72h-17.77c0-15.68,12.91-25.96,32.76-25.96s31.51,11.24,31.51,31.09v40.53h-18.88l-1.39-9.16c-2.22,6.39-11.38,10.97-21.79,10.97-14.71,0-23.87-8.61-23.87-22.21ZM1075.63,145.96v-3.75l-10.83.97c-9.3.83-12.63,2.91-12.63,7.36,0,5,3.05,7.36,9.58,7.36,8.19,0,13.88-4.03,13.88-11.94Z"/>
+          <path d="M1106.03,171.91v-104.66h21.38v104.66h-21.38Z"/>
+          <path d="M1135.03,151.51c0-12.77,9.02-20.68,25.68-21.93l19.43-1.53v-1.11c0-6.8-4.16-10.41-11.8-10.41-9.02,0-13.88,3.47-13.88,9.72h-17.77c0-15.68,12.91-25.96,32.76-25.96s31.51,11.24,31.51,31.09v40.53h-18.88l-1.39-9.16c-2.22,6.39-11.38,10.97-21.79,10.97-14.71,0-23.87-8.61-23.87-22.21ZM1180.28,145.96v-3.75l-10.83.97c-9.3.83-12.63,2.91-12.63,7.36,0,5,3.05,7.36,9.58,7.36,8.19,0,13.88-4.03,13.88-11.94Z"/>
+          <path d="M1225.94,149.98c.28,4.86,3.89,7.77,10.41,7.77s9.72-2.36,9.72-5.97c0-2.08-1.11-4.3-6.25-5.41l-12.77-2.78c-12.77-2.78-19.02-8.33-19.02-20.54,0-14.44,12.35-22.76,29.01-22.76s27.34,9.44,27.34,23.46h-20.27c0-4.72-2.91-7.91-8.05-7.91-4.86,0-7.91,2.5-7.91,6.25,0,3.19,2.64,5,7.5,6.11l12.91,2.78c11.38,2.5,17.63,7.77,17.63,18.88,0,14.85-12.63,23.87-30.67,23.87s-29.84-9.72-29.84-23.73h20.27Z"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- ===== INICIO Navegación ===== -->
+  <header class="site-header" id="top">
+    <div class="wrap nav__inner">
+      <a href="./" class="brand-lockup" aria-label="Gabriel Salas — Inicio">
+        <svg viewBox="0 0 1272 316" fill="currentColor" role="img" aria-label="Gabriel Salas">
+          <use href="#gs-wordmark-compact"/>
+        </svg>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav__links">
+          <li><a href="./" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="lucidez" data-i18n="nav.lucidez">Lucidez</a></li>
+          <li><a href="creativo" aria-current="page" data-i18n="nav.creativo">Creativo</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__controls">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="ES / EN — Switch language to English">
+          <span data-lang-label>ES / EN</span>
+        </button>
+
+        <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">
+          <span class="theme-btn__dot" aria-hidden="true"></span>
+          <span data-theme-label data-i18n="nav.theme">Día / Noche</span>
+        </button>
+
+        <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" data-i18n="nav.menu">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <ul class="mobile-menu__list">
+      <li><a href="./" data-menu-link data-i18n="nav.home">Inicio</a></li>
+      <li><a href="lucidez" data-menu-link data-i18n="nav.lucidez">Lucidez</a></li>
+      <li><a href="creativo" data-menu-link aria-current="page" data-i18n="nav.creativo">Creativo</a></li>
+    </ul>
+  </div>
+  <!-- ===== FIN Navegación ===== -->
+
+  <main id="contenido">
+    <!-- ===== Portada Creativo ===== -->
+    <section class="page-hero" aria-labelledby="titulo-creativo">
+      <svg class="page-hero__mark" viewBox="0 0 600 514.29" aria-hidden="true">
+        <use href="#gs-iso" fill="currentColor"/>
+      </svg>
+      <div class="wrap page-hero__box">
+        <p class="sec__eyebrow" data-i18n="cre.eyebrow">Archivo creativo y laboratorio</p>
+        <h1 class="page-hero__title" id="titulo-creativo" data-i18n="cre.title">Lo que armo, entreno y construyo.</h1>
+        <p class="page-hero__lead" data-i18n="cre.lead">El sistema interactivo, herramientas propias en navegador, música, historia y recomendaciones.</p>
+      </div>
+    </section>
+
+    <!-- ===== El sistema (5 nodos del cuerpo) ===== -->
+    <section class="sec sec--alt" id="nodos" aria-labelledby="titulo-nodos">
+      <div class="wrap">
+        <p class="sec__eyebrow" data-reveal data-i18n="sys.eyebrow">El sistema</p>
+        <h2 class="sec__title" id="titulo-nodos" data-split data-i18n="sys.title">Primero el orden. Después la IA.</h2>
+
+        <div class="nodes-lab">
+          <div class="avatar-stage" id="avatarStage">
+            <div class="avatar-stage__grid" aria-hidden="true"></div>
+            <button type="button" class="btn btn--ghost btn--sm node-reset" id="nodeReset" aria-label="Volver a vista completa del cuerpo" data-i18n="sys.reset">Vista general</button>
+
+            <div class="avatar-viewport">
+              <div class="avatar-camera" id="avatarCamera">
+                <picture class="avatar-pose is-active" data-pose="idle" aria-hidden="false">
+                  <img src="img/gabriel-idle-420.webp" srcset="img/gabriel-idle-420.webp 420w, img/gabriel-idle-640.webp 640w, img/gabriel-idle-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas en postura neutra" loading="lazy" decoding="async">
+                </picture>
+                <picture class="avatar-pose" data-pose="cabeza" aria-hidden="true">
+                  <img src="img/gabriel-cabeza-420.webp" srcset="img/gabriel-cabeza-420.webp 420w, img/gabriel-cabeza-640.webp 640w, img/gabriel-cabeza-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas pensando con cubo violeta" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <picture class="avatar-pose" data-pose="pecho" aria-hidden="true">
+                  <img src="img/gabriel-pecho-420.webp" srcset="img/gabriel-pecho-420.webp 420w, img/gabriel-pecho-640.webp 640w, img/gabriel-pecho-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas sosteniendo un brote y un nodo violeta" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <picture class="avatar-pose" data-pose="piernas" aria-hidden="true">
+                  <img src="img/gabriel-piernas-420.webp" srcset="img/gabriel-piernas-420.webp 420w, img/gabriel-piernas-640.webp 640w, img/gabriel-piernas-1100.webp 1100w" sizes="(max-width: 919px) 184px, 320px" width="1100" height="1956" alt="Gabriel Salas con el pie sobre una pelota de fútbol" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+
+                <button type="button" class="body-node body-node--cabeza" data-node-btn="cabeza" aria-label="Nodo 1: Cabeza — Diseño y criterio" aria-expanded="false">
+                  <span class="body-node__ring" aria-hidden="true"><span class="body-node__dot"></span></span>
+                </button>
+                <button type="button" class="body-node body-node--vision" data-node-btn="vision" aria-label="Nodo 2: Visión — Perspectiva" aria-expanded="false">
+                  <span class="body-node__ring" aria-hidden="true"><span class="body-node__dot"></span></span>
+                </button>
+                <button type="button" class="body-node body-node--pecho" data-node-btn="pecho" aria-label="Nodo 3: Pecho — Historia personal" aria-expanded="false">
+                  <span class="body-node__ring" aria-hidden="true"><span class="body-node__dot"></span></span>
+                </button>
+                <button type="button" class="body-node body-node--manos" data-node-btn="manos" aria-label="Nodo 4: Manos — Jardinería y ejecución" aria-expanded="false">
+                  <span class="body-node__ring" aria-hidden="true"><span class="body-node__dot"></span></span>
+                </button>
+                <button type="button" class="body-node body-node--piernas" data-node-btn="piernas" aria-label="Nodo 5: Piernas — Bases, sistemas y fútbol" aria-expanded="false">
+                  <span class="body-node__ring" aria-hidden="true"><span class="body-node__dot"></span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="node-preview" id="nodePreview" aria-hidden="true">
+              <span class="node-preview__zone" id="nodePreviewZone"></span>
+              <span class="node-preview__text" id="nodePreviewText"></span>
+            </div>
+          </div>
+
+          <div>
+            <div class="node-tabs" role="tablist" aria-label="Zonas del cuerpo de Gabriel">
+              <button type="button" class="node-tab is-active" role="tab" aria-selected="true" aria-controls="panel-cabeza" data-node-tab="cabeza" data-i18n="tab.cabeza">01 · Cabeza</button>
+              <button type="button" class="node-tab" role="tab" aria-selected="false" aria-controls="panel-vision" data-node-tab="vision" data-i18n="tab.vision">02 · Visión</button>
+              <button type="button" class="node-tab" role="tab" aria-selected="false" aria-controls="panel-pecho" data-node-tab="pecho" data-i18n="tab.pecho">03 · Pecho</button>
+              <button type="button" class="node-tab" role="tab" aria-selected="false" aria-controls="panel-manos" data-node-tab="manos" data-i18n="tab.manos">04 · Manos</button>
+              <button type="button" class="node-tab" role="tab" aria-selected="false" aria-controls="panel-piernas" data-node-tab="piernas" data-i18n="tab.piernas">05 · Piernas</button>
+            </div>
+
+            <div class="node-panel" aria-live="polite">
+              <div class="node-card" id="panel-cabeza" role="tabpanel" data-node-panel="cabeza">
+                <div class="node-card__head">
+                  <span class="node-card__eyebrow" data-i18n="n1.eyebrow">01 · Cabeza · Criterio</span>
+                  <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
+                </div>
+                <h3 class="node-card__title" data-i18n="n1.title">Pensar antes de modificar</h3>
+                <p class="node-card__text" data-i18n="n1.text">Si tu negocio es un desorden, la IA solo acelera ese desorden. Primero ordenamos qué vendés, a quién y cómo.</p>
+                <div class="node-card__extra">
+                  <span data-i18n="n1.extra1">Caso: </span><a href="https://garumar.com" target="_blank" rel="noopener noreferrer">garumar.com</a>
+                </div>
+                <div class="node-card__actions">
+                  <a class="btn btn--primary btn--sm" data-i18n="n1.cta" href="lucidez">Tener Lucidez</a>
+                </div>
+              </div>
+
+              <div class="node-card" id="panel-vision" role="tabpanel" data-node-panel="vision">
+                <div class="node-card__head">
+                  <span class="node-card__eyebrow" data-i18n="n2.eyebrow">02 · Visión · Acompañamiento</span>
+                  <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
+                </div>
+                <h3 class="node-card__title" data-i18n="n2.title">¿Realmente entendés lo que usás?</h3>
+                <p class="node-card__text" data-i18n="n2.text">Pagar ChatGPT no es usar IA. Miramos dónde perdés horas hoy y aplicamos lo que sirve, sin vueltas.</p>
+                <div class="node-card__actions">
+                  <a class="btn btn--primary btn--sm" data-wa="Hola Gabi, vi tu web y quiero charlar sobre cómo aplicar IA en mi empresa." data-i18n-wa="wa.vision" data-i18n="n2.cta" href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20web%20y%20quiero%20charlar%20sobre%20c%C3%B3mo%20aplicar%20IA%20en%20mi%20empresa." target="_blank" rel="noopener noreferrer">Charlemos tu caso</a>
+                </div>
+              </div>
+
+              <div class="node-card" id="panel-pecho" role="tabpanel" data-node-panel="pecho">
+                <div class="node-card__head">
+                  <span class="node-card__eyebrow" data-i18n="n4.eyebrow">03 · Pecho · Criterio</span>
+                  <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
+                </div>
+                <h3 class="node-card__title" data-i18n="n4.title">Sin careta corporativa</h3>
+                <p class="node-card__text" data-i18n="n4.text">Lo que aplico salió de mi experiencia en agencias, radio, emprendimientos propios y resolver problemas para dueños de negocios.</p>
+                <div class="node-card__actions">
+                  <a class="btn btn--primary btn--sm" data-wa="Hola Gabi, leí tu historia y quería charlar directo con vos." data-i18n-wa="wa.pecho" data-i18n="n4.cta" href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20le%C3%AD%20tu%20historia%20y%20quer%C3%ADa%20charlar%20directo%20con%20vos." target="_blank" rel="noopener noreferrer">Hablemos directo</a>
+                </div>
+              </div>
+
+              <div class="node-card" id="panel-manos" role="tabpanel" data-node-panel="manos">
+                <div class="node-card__head">
+                  <span class="node-card__eyebrow" data-i18n="n5.eyebrow">04 · Manos · Ejecución</span>
+                  <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
+                </div>
+                <h3 class="node-card__title" data-i18n="n5.title">Lo cotidiano</h3>
+                <p class="node-card__text" data-i18n="n5.text">No necesitás 30 herramientas nuevas. Uso Gemini, ChatGPT y Claude todos los días en tareas reales.</p>
+                <div class="node-card__actions">
+                  <a class="btn btn--primary btn--sm" data-wa="Hola Gabi, quiero aprender a usar herramientas reales de IA en mi trabajo." data-i18n-wa="wa.manos" data-i18n="n5.cta" href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20quiero%20aprender%20a%20usar%20herramientas%20reales%20de%20IA%20en%20mi%20trabajo." target="_blank" rel="noopener noreferrer">Consultame cómo aplicarlo</a>
+                </div>
+              </div>
+
+              <div class="node-card" id="panel-piernas" role="tabpanel" data-node-panel="piernas">
+                <div class="node-card__head">
+                  <span class="node-card__eyebrow" data-i18n="n6.eyebrow">05 · Piernas · Bases</span>
+                  <svg class="node-card__mark" viewBox="0 0 600 514.29" aria-hidden="true"><use href="#gs-iso" fill="currentColor"/></svg>
+                </div>
+                <h3 class="node-card__title" data-i18n="n6.title">Bases antes de automatizar</h3>
+                <p class="node-card__text" data-i18n="n6.text">Si el equipo está mal parado, correr más no sirve. Ordenamos cómo atendés y vendés; después automatizamos.</p>
+                <div class="node-card__actions">
+                  <a class="btn btn--primary btn--sm" data-i18n="n6.cta" href="sistemico">Conocé Sistémico</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Música, Experimentos y Portfolio ===== -->
+    <section class="sec" id="proyectos" aria-labelledby="titulo-proyectos">
+      <div class="wrap">
+        <p class="sec__eyebrow" data-reveal data-i18n="proj.eyebrow">Trabajos</p>
+        <h2 class="sec__title" id="titulo-proyectos" data-split data-i18n="proj.title">Lo que hago y lo que estoy creando.</h2>
+
+        <div class="showcase-grid">
+          <article class="work-card" data-reveal>
+            <div class="work-card__media">
+              <img src="img/02.webp" alt="Jibril — Laboratorio de música electrónica" width="1920" height="1080" loading="lazy">
+            </div>
+            <div>
+              <div class="work-card__meta">
+                <span class="work-card__tag" data-i18n="p2.tag">Música electrónica</span>
+              </div>
+              <h3 class="work-card__title" data-i18n="p2.title">Jibril</h3>
+              <p class="work-card__desc" data-i18n="p2.desc">Trap y electrónica. Mi laboratorio de sonido y ritmo.</p>
+              <div class="work-card__actions">
+                <a class="btn btn--primary btn--sm" href="https://soundcloud.com/jibril-arg" target="_blank" rel="noopener noreferrer" data-i18n="p2.visit">Escuchar en SoundCloud</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-more" data-reveal>
+          <details class="experiments-box" open>
+            <summary class="experiments-toggle">
+              <span class="experiments-toggle__copy">
+                <span class="experiments-toggle__kicker" data-i18n="exp.kicker">Laboratorio propio · 3 apps en vivo</span>
+                <span class="experiments-toggle__title" data-i18n="exp.summary">Mis Experimentos</span>
+                <span class="experiments-toggle__sub" data-i18n="exp.sub">Herramientas que desarrollo y publico directo en la web: monitoreo en vivo, síntesis visual y edición en navegador.</span>
+              </span>
+              <span class="experiments-toggle__badge">
+                <span class="experiments-toggle__pill" data-i18n="exp.pill">Ver apps</span>
+                <span class="experiments-toggle__icon" aria-hidden="true"></span>
+              </span>
+            </summary>
+            <div class="experiments-list">
+              <article class="experiment-item">
+                <div>
+                  <span class="experiment-item__tag" data-i18n="exp.tag1">Monitor en vivo</span>
+                  <h3 class="experiment-item__title" data-i18n="exp.t1">Monitor Río Paraguay</h3>
+                  <p class="experiment-item__desc" data-i18n="exp.d1">Monitor del nivel del río Paraguay en Formosa y alertas de crecida con datos oficiales.</p>
+                </div>
+                <div>
+                  <a class="btn btn--primary btn--sm" href="https://gabisalasok.github.io/flood/" target="_blank" rel="noopener noreferrer" data-i18n="exp.b1">Abrir app ↗</a>
+                </div>
+              </article>
+
+              <article class="experiment-item">
+                <div>
+                  <span class="experiment-item__tag" data-i18n="exp.tag2">Sintetizador visual</span>
+                  <h3 class="experiment-item__title" data-i18n="exp.t2">Omniesfera</h3>
+                  <p class="experiment-item__desc" data-i18n="exp.d2">Sintetizador visual en el navegador con capas en tiempo real, tramas y exportación en HD.</p>
+                </div>
+                <div>
+                  <a class="btn btn--primary btn--sm" href="https://gabisalasok.github.io/synth-visual/" target="_blank" rel="noopener noreferrer" data-i18n="exp.b2">Abrir app ↗</a>
+                </div>
+              </article>
+
+              <article class="experiment-item">
+                <div>
+                  <span class="experiment-item__tag" data-i18n="exp.tag3">Editor visual</span>
+                  <h3 class="experiment-item__title" data-i18n="exp.t3">Cianotipia</h3>
+                  <p class="experiment-item__desc" data-i18n="exp.d3">Aplicá tramados a tus imágenes directo en el navegador, sin subir archivos.</p>
+                </div>
+                <div>
+                  <a class="btn btn--primary btn--sm" href="https://gabisalasok.github.io/cianotipia/" target="_blank" rel="noopener noreferrer" data-i18n="exp.b3">Abrir app ↗</a>
+                </div>
+              </article>
+            </div>
+          </details>
+
+          <div class="portfolio-spotlight">
+            <div class="portfolio-spotlight__copy">
+              <p class="portfolio-spotlight__eyebrow" data-i18n="port.eyebrow">Archivo visual · Behance</p>
+              <h3 class="portfolio-spotlight__title" data-i18n="proj.behance">Portfolio completo</h3>
+              <p class="portfolio-spotlight__desc" data-i18n="port.desc">Identidades de marca, dirección de arte, diseño editorial y piezas seleccionadas.</p>
+            </div>
+            <a class="btn portfolio-spotlight__cta" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer" data-i18n="port.cta">Explorar en Behance ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Historia ===== -->
+    <section class="sec sec--alt" id="historia" aria-labelledby="titulo-historia">
+      <div class="wrap story-wrap">
+        <div>
+          <p class="sec__eyebrow" data-reveal data-i18n="story.eyebrow">Historia</p>
+          <h2 class="story-outline" id="titulo-historia" data-lit data-i18n="story.title">DESDE PEQUEÑO</h2>
+        </div>
+
+        <div class="story-copy" data-reveal>
+          <p data-i18n="story.p1">Soy Gabriel. De chico me compraron muchos libros y enciclopedias, por ende leía mucho y más adelante me hice autodidacta. Arranqué trabajando en pequeñas cosas, trabajos con los que no conectaba (pero aprendía mucho) y fui escalando.</p>
+          <p data-i18n="story.p2">Trabajé 8 años en radio / streaming, luego en agencias de branding internacionales, así que vi cuáles son las estrategias que funcionan para grandes públicos. Todo eso me llevó a aprender que casi ningún equipo falla por falta de ganas: fallan por desorden.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cómica y Saludable (Testimonio) ===== -->
+    <section class="sec" id="comica" aria-labelledby="titulo-comica">
+      <div class="wrap">
+        <p class="sec__eyebrow" data-reveal data-i18n="test.eyebrow">Recomendaciones</p>
+        <h2 class="sec__title" id="titulo-comica" data-split data-i18n="cre.testTitle">Cómica y Saludable · Branding e Identidad.</h2>
+
+        <div class="testimonial-card" data-reveal>
+          <blockquote class="testimonial-card__quote" data-i18n="test.quote">“Trabajar con Gabriel fue una experiencia muy linda. Aparte de tener toda su predisposición para cualquier duda, estuvo en todos los detalles de la marca que quería crear. Excelente persona y profesional.”</blockquote>
+          <footer class="testimonial-card__meta">
+            <span class="testimonial-card__author" data-i18n="test.author">Micaela Aponte</span>
+            <span data-i18n="test.date">Cómica y Saludable · Branding e Identidad + Estrategia RSS</span>
+          </footer>
+          <details class="testimonial-shot" open>
+            <summary class="testimonial-shot__toggle" data-i18n="test.viewShot">Ver captura real</summary>
+            <div class="testimonial-shot__frame">
+              <img src="img/testimonio-micaela.webp"
+                   width="1131" height="288"
+                   loading="lazy"
+                   alt="Captura original de la recomendación de Micaela Aponte sobre Cómica y Saludable">
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== INICIO Footer ===== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <svg class="footer__logo" viewBox="0 0 1266.2 352.16" fill="currentColor" role="img" aria-label="Gabriel Salas — Diseño y Sistemas">
+            <path class="fl" d="M375.64,117.39h-46.96c-19.45,0-35.22,15.77-35.22,35.22v23.59c-.06,33.1-27.15,58.52-58.58,58.58h-23.59c-19.45,0-35.22-15.77-35.22-35.22v-46.95c0-19.45,15.77-35.22,35.22-35.22h46.96c19.45,0,35.22-15.77,35.22-35.22v-46.95c0-19.45-15.77-35.22-35.22-35.22h-74.6C91.68,0,9.56,67.24.83,158.78c-10.01,105.02,72.3,193.38,175.25,193.38h82.17c19.45,0,35.22-15.77,35.22-35.22v-23.53c.03-30.13,23.38-58.64,58.7-58.64h23.48c19.45,0,35.22-15.77,35.22-35.22v-46.95c0-19.45-15.77-35.22-35.22-35.22"/>
+            <g class="fl">
+              <path d="M491.04,121.53c0,20.68,11.66,30.95,28.04,30.95s24.43-9.16,25.4-19.85h-27.21v-19.71h48.3v58.99h-19.29l-1.25-9.3c-5.55,6.52-16.66,10.83-28.87,10.83-28.73,0-48.86-21.1-48.86-52.61s20.68-53.3,52.47-53.3c24.57,0,43.45,14.44,45.81,36.64h-23.6c-2.64-10.83-12.08-15.55-22.76-15.55-18.6,0-28.18,13.05-28.18,32.9Z"/>
+              <path d="M573.06,151.51c0-12.77,9.02-20.68,25.68-21.93l19.43-1.53v-1.11c0-6.8-4.16-10.41-11.8-10.41-9.02,0-13.88,3.47-13.88,9.72h-17.77c0-15.68,12.91-25.96,32.76-25.96s31.51,11.24,31.51,31.09v40.53h-18.88l-1.39-9.16c-2.22,6.39-11.38,10.97-21.79,10.97-14.71,0-23.87-8.61-23.87-22.21ZM618.31,145.96v-3.75l-10.83.97c-9.3.83-12.63,2.91-12.63,7.36,0,5,3.05,7.36,9.58,7.36,8.19,0,13.88-4.03,13.88-11.94Z"/>
+              <path d="M648.71,171.91v-104.66h21.38v43.31c4.16-6.25,13.33-10.41,23.32-10.41,19.43,0,31.79,15.13,31.79,37.75s-13.74,35.81-33.45,35.81c-9.72,0-18.04-4.3-21.79-10.69l-1.11,8.88h-20.13ZM687.15,154.14c10.13,0,16.52-7.08,16.52-17.35s-6.39-17.35-16.52-17.35-16.93,6.94-16.93,17.35,6.94,17.35,16.93,17.35Z"/>
+              <path d="M779.73,122.64h-6.8c-12.21,0-19.57,5.41-19.57,19.15v30.12h-21.38v-69.26h20.13l1.11,10.27c2.92-6.8,9.02-11.38,18.32-11.38,2.5,0,5.27.28,8.19.97v20.13Z"/>
+              <path d="M784.72,79.47c0-6.8,5.41-12.08,12.21-12.08s12.08,5.28,12.08,12.08-5.41,12.21-12.08,12.21-12.21-5.41-12.21-12.21ZM786.39,102.51h21.38v69.4h-21.38v-69.4Z"/>
+              <path d="M813.18,137.07c0-21.65,14.57-36.78,35.53-36.78s35.39,14.3,35.39,36.92v5.41l-50.39.28c1.25,9.16,6.39,13.46,15.82,13.46,8.05,0,13.74-2.91,15.27-7.91h19.57c-2.5,15.41-16.24,25.26-35.26,25.26-20.96,0-35.95-15.27-35.95-36.64ZM834,129.71h28.87c0-7.36-5.41-12.08-14.02-12.08s-13.19,3.75-14.85,12.08Z"/>
+              <path d="M891.18,171.91v-104.66h21.38v104.66h-21.38Z"/>
+              <path d="M989.03,67.25c22.07,0,35.95,12.21,35.95,31.65h-22.35c0-7.22-5.41-11.66-13.88-11.66-9.16,0-14.99,4.16-14.99,10.97,0,6.25,3.19,9.3,10.41,10.83l15.41,3.19c18.32,3.75,27.07,12.49,27.07,28.73,0,19.85-15.55,32.76-39.14,32.76s-37.75-12.35-37.75-31.65h22.35c0,7.5,5.55,11.66,15.55,11.66s16.52-4.03,16.52-10.55c0-5.69-2.64-8.61-9.44-9.99l-15.68-3.19c-18.32-3.75-27.76-14.16-27.76-30.95,0-18.6,15.68-31.79,37.75-31.79Z"/>
+              <path d="M1030.38,151.51c0-12.77,9.02-20.68,25.68-21.93l19.43-1.53v-1.11c0-6.8-4.16-10.41-11.8-10.41-9.02,0-13.88,3.47-13.88,9.72h-17.77c0-15.68,12.91-25.96,32.76-25.96s31.51,11.24,31.51,31.09v40.53h-18.88l-1.39-9.16c-2.22,6.39-11.38,10.97-21.79,10.97-14.71,0-23.87-8.61-23.87-22.21ZM1075.63,145.96v-3.75l-10.83.97c-9.3.83-12.63,2.91-12.63,7.36,0,5,3.05,7.36,9.58,7.36,8.19,0,13.88-4.03,13.88-11.94Z"/>
+              <path d="M1106.03,171.91v-104.66h21.38v104.66h-21.38Z"/>
+              <path d="M1135.03,151.51c0-12.77,9.02-20.68,25.68-21.93l19.43-1.53v-1.11c0-6.8-4.16-10.41-11.8-10.41-9.02,0-13.88,3.47-13.88,9.72h-17.77c0-15.68,12.91-25.96,32.76-25.96s31.51,11.24,31.51,31.09v40.53h-18.88l-1.39-9.16c-2.22,6.39-11.38,10.97-21.79,10.97-14.71,0-23.87-8.61-23.87-22.21ZM1180.28,145.96v-3.75l-10.83.97c-9.3.83-12.63,2.91-12.63,7.36,0,5,3.05,7.36,9.58,7.36,8.19,0,13.88-4.03,13.88-11.94Z"/>
+              <path d="M1225.94,149.98c.28,4.86,3.89,7.77,10.41,7.77s9.72-2.36,9.72-5.97c0-2.08-1.11-4.3-6.25-5.41l-12.77-2.78c-12.77-2.78-19.02-8.33-19.02-20.54,0-14.44,12.35-22.76,29.01-22.76s27.34,9.44,27.34,23.46h-20.27c0-4.72-2.91-7.91-8.05-7.91-4.86,0-7.91,2.5-7.91,6.25,0,3.19,2.64,5,7.5,6.11l12.91,2.78c11.38,2.5,17.63,7.77,17.63,18.88,0,14.85-12.63,23.87-30.67,23.87s-29.84-9.72-29.84-23.73h20.27Z"/>
+            </g>
+            <g class="fl">
+              <path d="M564.33,266.57v-60.21h18.53c18.53,0,30.88,12.11,30.88,30.11s-12.27,30.11-30.71,30.11h-18.7ZM570.51,211.91v49.11h12.27c15.01,0,24.62-9.59,24.62-24.56s-9.61-24.56-24.79-24.56h-12.09Z"/>
+              <path d="M618.72,210.39c0-2.35,1.97-4.37,4.37-4.37s4.46,2.02,4.46,4.37-2.06,4.29-4.46,4.29-4.37-1.93-4.37-4.29ZM620.17,225.87h5.92v40.7h-5.92v-40.7Z"/>
+              <path d="M637.16,255.14c0,4.71,3.6,7.65,9.44,7.65,6.43,0,10.21-2.69,10.21-7.06,0-3.36-1.71-5.3-6.6-6.48l-7.12-1.77c-7.21-1.77-10.72-5.47-10.72-11.02,0-7.15,6.09-11.69,15.01-11.69s14.41,4.71,14.67,12.28h-5.75c-.17-4.71-3.52-7.48-9.09-7.48s-9.09,2.44-9.09,6.81c0,3.11,2.23,5.3,6.78,6.39l7.12,1.77c7.21,1.77,10.47,5.05,10.47,10.93,0,7.32-6.35,12.11-15.78,12.11s-15.18-4.88-15.18-12.45h5.66Z"/>
+              <path d="M665.89,246.22c0-12.7,8.06-21.45,19.9-21.45s18.87,7.82,18.87,19.34v2.86h-33.02c.43,9.92,5.75,15.64,14.67,15.64,6.78,0,11.15-2.86,12.7-8.24h5.66c-2.23,8.58-8.66,13.2-18.44,13.2-12.18,0-20.33-8.58-20.33-21.36ZM671.81,242.77h26.93c0-7.82-5.15-13.03-12.95-13.03s-12.95,5.05-13.98,13.03Z"/>
+              <path d="M710.67,266.57v-40.7h5.15l.86,7.06c2.75-5.21,8.24-8.16,14.24-8.16,11.41,0,16.13,6.64,16.13,16.9v24.89h-5.92v-23.63c0-9.5-4.37-12.87-11.24-12.87-8.49,0-13.3,6.06-13.3,15.22v21.28h-5.92ZM716.76,219.73c-.34-5.55,2.14-8.91,6.35-8.91,4.63,0,6.95,4.54,10.38,4.54,2.06,0,2.92-1.51,2.92-4.54h4.2c.26,5.8-2.23,8.91-6.69,8.91-4.98,0-7.21-4.54-10.12-4.54-1.8,0-2.75,1.6-2.75,4.54h-4.29Z"/>
+              <path d="M773.64,224.78c12.18,0,21.1,9,21.1,21.45s-8.92,21.36-21.1,21.36-21.1-9-21.1-21.36,8.92-21.45,21.1-21.45ZM773.64,262.37c8.84,0,15.1-6.64,15.1-16.23s-6.26-16.15-15.1-16.15-15.1,6.73-15.1,16.15,6.18,16.23,15.1,16.23Z"/>
+              <path d="M816.87,279.52h4.55c3.6,0,7.2-.25,9.26-5.72l1.8-4.79-16.81-43.14h6.26l13.38,35.49,13.12-35.49h6.09l-19.04,50.04c-2.4,6.39-6.43,9-12.35,9-2.49,0-4.37-.17-6.26-.59v-4.79Z"/>
+              <path d="M896.56,205.26c11.07,0,18.36,6.06,19.3,16.15h-6.26c-.69-6.81-5.4-10.68-13.12-10.68-8.66,0-14.33,4.37-14.33,11.19,0,5.3,3.17,8.66,9.61,10.26l10.55,2.52c9.61,2.27,14.58,7.65,14.58,15.81,0,10.43-8.24,17.07-20.93,17.07-11.92,0-19.99-6.14-20.76-15.98h6.35c.34,6.31,6,10.43,14.41,10.43,9.01,0,14.75-4.29,14.75-11.19,0-5.38-3.09-8.91-9.69-10.43l-10.38-2.52c-9.61-2.27-14.67-7.65-14.67-15.89,0-10.09,8.24-16.74,20.59-16.74Z"/>
+              <path d="M921.78,210.39c0-2.35,1.97-4.37,4.37-4.37s4.46,2.02,4.46,4.37-2.06,4.29-4.46,4.29-4.37-1.93-4.37-4.29ZM923.23,225.87h5.92v40.7h-5.92v-40.7Z"/>
+              <path d="M940.22,255.14c0,4.71,3.6,7.65,9.44,7.65,6.43,0,10.21-2.69,10.21-7.06,0-3.36-1.71-5.3-6.6-6.48l-7.12-1.77c-7.21-1.77-10.72-5.47-10.72-11.02,0-7.15,6.09-11.69,15.01-11.69s14.41,4.71,14.67,12.28h-5.75c-.17-4.71-3.52-7.48-9.09-7.48s-9.09,2.44-9.09,6.81c0,3.11,2.23,5.3,6.78,6.39l7.12,1.77c7.21,1.77,10.47,5.05,10.47,10.93,0,7.32-6.35,12.11-15.78,12.11s-15.18-4.88-15.18-12.45h5.66Z"/>
+              <path d="M975.56,266.57v-35.83h-8.32v-4.88h8.32v-12.87h5.83v12.87h8.32v4.88h-8.32v35.83h-5.83Z"/>
+              <path d="M990.66,246.22c0-12.7,8.06-21.45,19.9-21.45s18.87,7.82,18.87,19.34v2.86h-33.02c.43,9.92,5.75,15.64,14.67,15.64,6.78,0,11.15-2.86,12.7-8.24h5.66c-2.23,8.58-8.66,13.2-18.44,13.2-12.18,0-20.33-8.58-20.33-21.36ZM996.58,242.77h26.93c0-7.82-5.15-13.03-12.95-13.03s-12.95,5.05-13.98,13.03Z"/>
+              <path d="M1035.44,266.57v-40.7h5.15l.69,5.8c2.06-4.29,6.69-6.9,12.52-6.9,6.52,0,11.41,3.36,13.38,8.66,1.89-5.3,6.95-8.66,13.64-8.66,9.01,0,14.93,5.72,14.93,15.14v26.66h-5.75v-25.48c0-6.98-3.95-11.1-10.29-11.1-6.95,0-11.07,5.13-11.07,11.44v25.15h-5.83v-25.57c0-6.9-4.03-10.93-10.29-10.93-6.95,0-11.15,5.05-11.15,11.27v25.23h-5.92Z"/>
+              <path d="M1102.09,255.56c0-7.49,5.83-12.19,15.53-12.95l13.73-1.09v-1.35c0-7.99-4.89-10.51-10.98-10.51-7.21,0-11.5,3.2-11.5,8.66h-5.4c0-8.24,6.86-13.54,17.07-13.54,9.61,0,16.64,4.71,16.64,15.48v26.32h-4.98l-.77-7.15c-2.57,5.13-8.24,8.16-15.27,8.16-8.84,0-14.07-4.88-14.07-12.03ZM1131.34,248.07v-2.19l-12.27.92c-7.81.67-10.98,4.04-10.98,8.58,0,4.96,3.77,7.49,9.44,7.49,8.75,0,13.81-5.97,13.81-14.8Z"/>
+              <path d="M1147.72,255.14c0,4.71,3.6,7.65,9.44,7.65,6.43,0,10.21-2.69,10.21-7.06,0-3.36-1.71-5.3-6.6-6.48l-7.12-1.77c-7.21-1.77-10.72-5.47-10.72-11.02,0-7.15,6.09-11.69,15.01-11.69s14.41,4.71,14.67,12.28h-5.75c-.17-4.71-3.52-7.48-9.09-7.48s-9.09,2.44-9.09,6.81c0,3.11,2.23,5.3,6.78,6.39l7.12,1.77c7.21,1.77,10.47,5.05,10.47,10.93,0,7.32-6.35,12.11-15.78,12.11s-15.18-4.88-15.18-12.45h5.66Z"/>
+            </g>
+          </svg>
+        </div>
+
+        <ul class="footer__nav">
+          <li><a href="./" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="lucidez" data-i18n="nav.lucidez">Lucidez</a></li>
+          <li><a href="creativo" data-i18n="nav.creativo">Creativo</a></li>
+          <li><a href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer">Behance</a></li>
+          <li><a href="https://www.instagram.com/gabisalas.ia/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@gabisalasia" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="foot.tagline">Gabriel Salas · IA, orden y sistemas para negocios</span>
+        <span data-i18n="foot.location">© 2026 · Formosa, Argentina</span>
+        <a href="#top" data-i18n="foot.top">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== FIN Footer ===== -->
+
+  <a class="wa-fab"
+     data-wa="Hola Gabi, vi tu web y quiero arrancar por Lucidez para ordenar mi negocio. Te cuento un poco en qué ando:"
+     data-i18n-wa="wa.hero"
+     data-i18n-aria="cta.whatsapp"
+     aria-label="Hablemos por WhatsApp"
+     href="https://wa.me/5491123869607?text=Hola%20Gabi%2C%20vi%20tu%20web%20y%20quiero%20arrancar%20por%20Lucidez%20para%20ordenar%20mi%20negocio.%20Te%20cuento%20un%20poco%20en%20qu%C3%A9%20ando%3A"
+     target="_blank" rel="noopener noreferrer">
+    <svg class="wa-fab__icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.37a9.85 9.85 0 0 1-1.52-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+  </a>
+
+  <script src="vendor/gsap.min.js" defer integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc"></script>
+  <script src="vendor/ScrollTrigger.min.js" defer integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh"></script>
+  <script src="vendor/SplitText.min.js" defer integrity="sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q"></script>
+  <script src="vendor/lenis.min.js" defer integrity="sha384-v5v9TZe0Qv8TraZzfqnGlZgHEUpkRhdqVkaWUkI6+BIsJOU0WxUuNx4/f6KcSCUK"></script>
+  <script src="js/main.js?v=20261230c" defer integrity="sha384-POGJxNC2G8gf9/C3q4JsmMXqUc+klmMZfzvJCL7PTxr4Tfv5OTRO+7F8R5IBN9su"></script>
+</body>
+</html>

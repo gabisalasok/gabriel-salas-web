@@ -600,6 +600,131 @@ button,a{font:inherit;color:inherit}
   }
 }
 
+/* ===== PORTADA ENFOCADA (HOME DIAGNÓSTICO) ===== */
+.hero-focus{
+  flex:1;
+  display:grid;
+  grid-template-columns:1fr;
+  align-items:center;
+  gap:clamp(26px,4.5vw,48px);
+  padding-top:clamp(10px,2vw,24px);
+}
+.hero-focus__copy{
+  position:relative;
+  z-index:4;
+  display:grid;
+  justify-items:start;
+  gap:18px;
+  max-width:640px;
+}
+.hero-focus__title{
+  margin:0;
+  font-family:var(--font-display);
+  font-weight:900;
+  font-size:clamp(2.2rem,6.8vw,4.15rem);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  color:var(--ink);
+}
+.hero-focus__accent{
+  color:var(--brand-text);
+}
+.hero-focus__lead{
+  margin:0;
+  max-width:44ch;
+  font-size:clamp(1.02rem,2.3vw,1.2rem);
+  line-height:1.5;
+  color:var(--muted);
+}
+.hero-focus__actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  gap:12px 18px;
+  width:auto;
+  padding-right:0;
+}
+.hero-focus__media{
+  position:relative;
+  z-index:2;
+  justify-self:center;
+  width:min(260px,68vw);
+  pointer-events:none;
+}
+.hero-focus__media picture{
+  display:block;
+  width:100%;
+  aspect-ratio:1100 / 1320;
+  overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);
+}
+@media (min-width:860px){
+  .hero-focus{
+    grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);
+    gap:clamp(32px,5vw,64px);
+  }
+  .hero-focus__actions{padding-right:0}
+  .hero-focus__media{
+    justify-self:end;
+    width:min(360px,30vw);
+    margin-bottom:-28px;
+  }
+}
+
+/* ===== LUCIDEZ COMPACTO + GARUMAR SPOTLIGHT + 3 LÍNEAS ===== */
+.home-lucidez-terms{
+  margin-top:clamp(24px,3.6vw,34px);
+}
+.case-spotlight{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:clamp(22px,3.6vw,32px);
+  margin-top:clamp(22px,3.2vw,30px);
+  align-items:start;
+}
+@media (min-width:880px){
+  .case-spotlight{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+#comica .testimonial-card{
+  margin-top:clamp(24px,3.6vw,34px);
+}
+.bio-list{
+  list-style:none;
+  margin:clamp(24px,3.4vw,32px) 0 0;
+  padding:0;
+  display:grid;
+  gap:0;
+  border-top:1px solid var(--line);
+}
+.bio-item{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:6px;
+  padding:20px 0;
+  border-bottom:1px solid var(--line);
+}
+@media (min-width:720px){
+  .bio-item{
+    grid-template-columns:180px minmax(0,1fr);
+    align-items:baseline;
+    gap:24px;
+  }
+}
+.bio-item__label{
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  color:var(--brand-text);
+}
+.bio-item__text{
+  margin:0;
+  font-size:clamp(1.02rem,1.8vw,1.14rem);
+  line-height:1.58;
+  color:var(--ink);
+}
+
 /* ===== ESTILO COMÚN DE SECCIONES ===== */
 .sec{
   padding-block:var(--section-y);
