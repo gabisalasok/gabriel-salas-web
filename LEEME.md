@@ -76,7 +76,7 @@ Cada punto pendiente está marcado en amarillo dentro de `index.html` para que n
 - **Qué queda afuera por `.gitignore` (no se sube):** `revision/`, `revision-muestra/`, `materiales/`, `direccion-de-arte.html` y `BRIEF-ETAPA-1.md`.
 - **Cómo actualizar después sin bajar el sitio:**
   1. Editá los archivos en `E:\DESKA\Gabriel Salas Web` (cada sección en `index.html` está delimitada con `<!-- ===== INICIO ... ===== -->` y `<!-- ===== FIN ... ===== -->`).
-  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261229a` en los 3 HTML y recalculá el hash `integrity="sha384-..."` para ese archivo.
+  2. Si modificás `css/styles.css` o `js/main.js`, subí el `?v=20261230a` en los 3 HTML y recalculá el hash `integrity="sha384-..."` para ese archivo.
   3. Hacés `git add .`, `git commit` y `git push origin main` — GitHub Pages reconstruye y actualiza la web online solo en ~30 a 60 segundos mientras la anterior sigue funcionando.
 
 ## 7. Capa de seguridad y rendimiento aplicada

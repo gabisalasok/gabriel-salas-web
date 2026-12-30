@@ -1067,8 +1067,8 @@ button,a{font:inherit;color:inherit}
   border-top:1px solid var(--line);
   padding-top:18px;
 }
-@media (min-width:820px){
-  .experiments-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (min-width:860px){
+  .experiments-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 }
 .experiment-item{
   display:flex;
