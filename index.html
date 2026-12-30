@@ -39,7 +39,7 @@
 
   <!-- Guardia no-js / js -->
   <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
-  <link rel="stylesheet" href="css/styles.css?v=20261230a" integrity="sha384-dWFXplxh+ZRc+5tA3PZns+AlcSg9Qr+QLpMBw3kQ+fPDEvF00fwfivI5YK8z2xbV">
+  <link rel="stylesheet" href="css/styles.css?v=20261230b" integrity="sha384-o1XA+YLyqw2rA27BlKF4Vma2/PLIzh75MxuIX0N7I0II4rEWcHWO43TgAO9CeDAR">
 
   <!-- Datos estructurados -->
   <script type="application/ld+json">
@@ -422,7 +422,17 @@
 
         <div class="projects-more" data-reveal>
           <details class="experiments-box">
-            <summary class="experiments-toggle" data-i18n="exp.summary">Mis Experimentos</summary>
+            <summary class="experiments-toggle">
+              <span class="experiments-toggle__copy">
+                <span class="experiments-toggle__kicker" data-i18n="exp.kicker">Laboratorio propio · 3 apps en vivo</span>
+                <span class="experiments-toggle__title" data-i18n="exp.summary">Mis Experimentos</span>
+                <span class="experiments-toggle__sub" data-i18n="exp.sub">Herramientas que desarrollo y publico directo en la web: monitoreo en vivo, síntesis visual y edición en navegador.</span>
+              </span>
+              <span class="experiments-toggle__badge">
+                <span class="experiments-toggle__pill" data-i18n="exp.pill">Ver apps</span>
+                <span class="experiments-toggle__icon" aria-hidden="true"></span>
+              </span>
+            </summary>
             <div class="experiments-list">
               <article class="experiment-item">
                 <div>
@@ -459,7 +469,14 @@
             </div>
           </details>
 
-          <a class="btn btn--ghost" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer" data-i18n="proj.behance">Ver portfolio en Behance</a>
+          <div class="portfolio-spotlight">
+            <div class="portfolio-spotlight__copy">
+              <p class="portfolio-spotlight__eyebrow" data-i18n="port.eyebrow">Archivo visual · Behance</p>
+              <h3 class="portfolio-spotlight__title" data-i18n="proj.behance">Portfolio completo</h3>
+              <p class="portfolio-spotlight__desc" data-i18n="port.desc">Identidades de marca, dirección de arte, diseño editorial y piezas seleccionadas.</p>
+            </div>
+            <a class="btn portfolio-spotlight__cta" href="https://www.behance.net/gabisalasok" target="_blank" rel="noopener noreferrer" data-i18n="port.cta">Explorar en Behance ↗</a>
+          </div>
         </div>
       </div>
     </section>
@@ -657,6 +674,6 @@
   <script src="vendor/ScrollTrigger.min.js" defer integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh"></script>
   <script src="vendor/SplitText.min.js" defer integrity="sha384-xb96EMJeax+NLXMC88ZBa1xAeAW+kn+horHh/zFlbMLG2UPWhMJJSlv7fi57hS+Q"></script>
   <script src="vendor/lenis.min.js" defer integrity="sha384-v5v9TZe0Qv8TraZzfqnGlZgHEUpkRhdqVkaWUkI6+BIsJOU0WxUuNx4/f6KcSCUK"></script>
-  <script src="js/main.js?v=20261230a" defer integrity="sha384-4SISebCwFyvLiJ4CHs3tMcchfxH4HSn8Y/U8wj46sHtjzufOknZBq+PIZDlkM3Lv"></script>
+  <script src="js/main.js?v=20261230b" defer integrity="sha384-fvjgrIaUmF0IGhtHUW52ZO0GCGQLGb5PHaFx/422+hFCVUw0zTm0R+4MSRnyRZl7"></script>
 </body>
 </html>
