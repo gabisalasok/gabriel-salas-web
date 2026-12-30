@@ -79,6 +79,7 @@
       'home.h1a': 'Tu negocio no debería frenarse',
       'home.h1b': 'cuando no estás.',
       'home.lead': 'Te ayudo a ver qué te está comiendo el día y qué cambiar primero.',
+      'home.meta': 'Sesión 1 a 1 por videollamada · Plan escrito + revisión a los 15 días · USD 80',
       'home.lucTitle': 'Lucidez: claridad en una sesión.',
       'home.lucLead': 'Miramos tu operación sin filtros y ordenamos qué cambiar primero antes de gastar tiempo o plata.',
       'home.creditDd': 'Si dentro de los 15 días de recibir tu diagnóstico decidís implementar conmigo, los USD 80 se descuentan del total.',
@@ -133,7 +134,7 @@
       'n6.eyebrow': '05 · Piernas · Bases',
       'n6.title': 'Bases antes de automatizar',
       'n6.text': 'Si el equipo está mal parado, correr más no sirve. Ordenamos cómo atendés y vendés; después automatizamos.',
-      'n6.cta': 'Conocé Sistémico',
+      'n6.cta': 'Quiero mi diagnóstico',
       'help.eyebrow': 'Cómo te ayudo',
       'help.title1': 'Primero vemos el desorden.',
       'help.title2': 'Después armamos el sistema.',
@@ -244,8 +245,10 @@
       'luc.t2.dt': 'Sin ataduras',
       'luc.t2.dd': 'El plan es tuyo. Podés implementarlo por tu cuenta o seguir conmigo.',
       'luc.t3.dt': 'Crédito a favor',
-      'luc.t3.dd': 'Si dentro de los 15 días de recibir tu diagnóstico pasás a Sistémico, los $80 USD se descuentan del total.',
-      'luc.cta': 'Tener Lucidez',
+      'luc.t3.dd': 'Si dentro de los 15 días de recibir tu diagnóstico decidís implementar conmigo, los USD 80 se descuentan del total.',
+      'luc.t4.dt': 'Formato y pago',
+      'luc.t4.dd': 'Videollamada 1 a 1 + documento accionable. Coordinamos día, horario y medio de pago (transferencia o medios digitales en ARS/USD) directo por WhatsApp.',
+      'luc.cta': 'Quiero mi diagnóstico →',
       'luc.next': 'Ver Paso 02: Sistémico',
       'sis.eyebrow': 'Paso 02 · Implementación',
       'sis.lead': 'Si tu negocio funciona solo cuando vos estás encima recordando todo, es momento de armar un sistema.',
@@ -331,6 +334,7 @@
       'home.h1a': 'Your business shouldn’t stall',
       'home.h1b': 'when you’re not there.',
       'home.lead': 'I help you spot what is eating up your day and what to change first.',
+      'home.meta': '1-on-1 video call · Written roadmap + 15-day check-in · USD 80',
       'home.lucTitle': 'Lucidez: clarity in one session.',
       'home.lucLead': 'We audit your operation with zero filters and set what to fix first before spending time or money.',
       'home.creditDd': 'If within 15 days of receiving your diagnosis you choose to implement with me, the full USD 80 goes toward the total.',
@@ -385,7 +389,7 @@
       'n6.eyebrow': '05 · Legs · Foundation',
       'n6.title': 'Foundation before automating',
       'n6.text': 'If the team is out of place, running harder fails. We fix service and sales first; then automate.',
-      'n6.cta': 'Explore Sistémico',
+      'n6.cta': 'Get my diagnosis',
       'help.eyebrow': 'How I help',
       'help.title1': 'First we spot the disorder.',
       'help.title2': 'Then we build the system.',
@@ -495,9 +499,11 @@
       'luc.t1.note': '(paid upon booking · our starting point to work together).',
       'luc.t2.dt': 'Zero lock-in',
       'luc.t2.dd': 'The plan is yours. Implement it on your own or continue with me.',
-      'luc.t3.dt': 'Credit toward Step 2',
-      'luc.t3.dd': 'If you move to Sistémico within 15 days of receiving your diagnosis, the full $80 USD goes toward the total.',
-      'luc.cta': 'Get Lucidez',
+      'luc.t3.dt': 'Credit toward implementation',
+      'luc.t3.dd': 'If within 15 days of receiving your diagnosis you choose to implement with me, the full USD 80 goes toward the total.',
+      'luc.t4.dt': 'Format & payment',
+      'luc.t4.dd': '1-on-1 video call + actionable roadmap. We coordinate day, time, and payment method (bank transfer or digital payment in ARS/USD) directly on WhatsApp.',
+      'luc.cta': 'Get my diagnosis →',
       'luc.next': 'See Step 02: Sistémico',
       'sis.eyebrow': 'Step 02 · Implementation',
       'sis.lead': 'If your business only works when you are watching every detail and remembering everything, it is time to build a system.',
@@ -828,6 +834,8 @@
   safe(() => {
     const stage = $('#avatarStage');
     const camera = $('#avatarCamera');
+    const panels = $$('[data-node-panel]');
+    if (!stage || !camera || !panels.length) return;
     const resetBtn = $('#nodeReset');
     const preview = $('#nodePreview');
     const previewZone = $('#nodePreviewZone');
@@ -835,8 +843,6 @@
     const poses = $$('.avatar-pose', stage);
     const bodyBtns = $$('[data-node-btn]', stage);
     const tabs = $$('[data-node-tab]');
-    const panels = $$('[data-node-panel]');
-    if (!stage || !camera || !panels.length) return;
 
     let state = 'IDLE';        // IDLE | APPROACHING | REVEALED | EXPANDED | DISMISSING
     let expandedId = null;
