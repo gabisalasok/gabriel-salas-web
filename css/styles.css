@@ -1810,6 +1810,57 @@ button,a{font:inherit;color:inherit}
   color:var(--brand-text);
 }
 
+/* ===== PREGUNTAS FRECUENTES (FAQ LUCIDEZ) ===== */
+.faq-list{
+  margin-top:clamp(22px,3.2vw,32px);
+  display:grid;
+  gap:12px;
+  max-width:860px;
+}
+.faq-item{
+  border:1px solid var(--line);
+  border-radius:var(--r-md);
+  background:var(--surface);
+  transition:border-color var(--t-hover) var(--ease);
+}
+.faq-item[open]{
+  border-color:color-mix(in srgb,var(--brand) 52%,var(--line));
+}
+@media (hover:hover){
+  .faq-item:hover{border-color:var(--brand-text)}
+}
+.faq-item__q{
+  list-style:none;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:18px 22px;
+  font-size:1.02rem;
+  font-weight:700;
+  line-height:1.4;
+  color:var(--ink);
+  cursor:pointer;
+}
+.faq-item__q::-webkit-details-marker{display:none}
+.faq-item__q::after{
+  content:"+";
+  flex:0 0 auto;
+  font-size:1.3rem;
+  font-weight:700;
+  line-height:1;
+  color:var(--brand-text);
+}
+.faq-item[open] .faq-item__q::after{content:"–"}
+.faq-item__q:focus-visible{outline:2px solid var(--brand-text);outline-offset:-2px;border-radius:var(--r-md)}
+.faq-item__a{
+  margin:0;
+  padding:0 22px 20px;
+  font-size:.96rem;
+  line-height:1.6;
+  color:var(--muted);
+}
+
 /* ===== BOTÓN FLOTANTE ESTÁTICO DE WHATSAPP (ABAJO A LA DERECHA) ===== */
 .wa-fab{
   position:fixed;

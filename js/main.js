@@ -48,14 +48,14 @@
 
   const I18N = Object.freeze({
     es: Object.freeze({
-      'meta.title': 'Gabriel Salas | Diagnóstico operativo e IA aplicada',
-      'meta.desc': 'Tu negocio no debería frenarse cuando no estás. Diagnóstico 1 a 1 Lucidez (USD 80) para ver qué te come el día y qué cambiar primero.',
-      'meta.title.lucidez': 'Lucidez | Paso 01 · Diagnóstico 1 a 1 — Gabriel Salas',
-      'meta.desc.lucidez': 'Paso 01 · Diagnóstico 1 a 1 (USD 80). Ordenamos tu operación y definimos un plan claro antes de tocar herramientas.',
+      'meta.title': 'Gabriel Salas | Consultor de IA aplicada y orden operativo para negocios',
+      'meta.desc': 'Consultoría y diagnóstico 1 a 1 Lucidez (USD 80) para dueños de negocios y PyMEs: ordená tus procesos y aplicá inteligencia artificial real en tu operación.',
+      'meta.title.lucidez': 'Lucidez | Diagnóstico operativo e IA para empresas (USD 80) — Gabriel Salas',
+      'meta.desc.lucidez': 'Sesión 1 a 1 de diagnóstico operativo e inteligencia artificial aplicada (USD 80). Qué cortar en 48 hs, mapa de IA real, hoja única de prioridades y revisión a 15 días.',
       'meta.title.sistemico': 'Sistémico | Paso 02 · Implementación — Gabriel Salas',
       'meta.desc.sistemico': 'Paso 02 · Implementación ($400 USD base fija). Procesos, datos e IA aplicada para que tu negocio no dependa de tu memoria.',
-      'meta.title.creativo': 'Creativo | Laboratorio, música y experimentos — Gabriel Salas',
-      'meta.desc.creativo': 'Archivo creativo de Gabriel Salas: sistema interactivo, herramientas propias en navegador, música (Jibril), historia y recomendaciones.',
+      'meta.title.creativo': 'Creativo | Apps de IA, sistema y laboratorio visual — Gabriel Salas',
+      'meta.desc.creativo': 'Laboratorio creativo de Gabriel Salas: herramientas web propias (Monitor Río Paraguay, Omniesfera, Cianotipia), mi sistema de 5 nodos, música (Jibril) y recomendaciones.',
       'nav.skip': 'Ir al contenido principal',
       'nav.home': 'Inicio',
       'nav.garumar': 'Garumar',
@@ -252,6 +252,18 @@
       'luc.t4.dd': 'Videollamada 1 a 1 + documento accionable. Coordinamos día, horario y medio de pago (transferencia o medios digitales en ARS/USD) directo por WhatsApp.',
       'luc.cta': 'Quiero mi diagnóstico →',
       'luc.next': 'Ver Paso 02: Sistémico',
+      'faq.eyebrow': 'Preguntas frecuentes',
+      'faq.title': 'Dudas comunes antes de reservar.',
+      'faq.q1': '¿Cómo se aplica inteligencia artificial en un negocio sin volverse loco con herramientas?',
+      'faq.a1': 'Primero ordenamos qué tareas te frenan hoy y recién ahí elegimos 1 o 2 herramientas reales (como Gemini, ChatGPT o Claude) para tu computadora, sin sumar suscripciones innecesarias.',
+      'faq.q2': '¿Necesito saber de programación o tecnología para hacer Lucidez?',
+      'faq.a2': 'No. Está pensado para dueños de negocios, emprendedores y PyMEs que quieren claridad en criollo, no jerga técnica.',
+      'faq.q3': '¿Cómo funciona la sesión y qué me llevo exactamente?',
+      'faq.a3': 'Nos reunimos 1 a 1 por videollamada para revisar tu operación real. Te llevás qué cortar en 48 hs, un mapa actualizado de IA para tu rubro, tu hoja única de prioridades y una revisión de seguimiento a los 15 días.',
+      'faq.q4': '¿Cómo se reserva fecha y cómo se paga?',
+      'faq.a4': 'Me escribís por WhatsApp, coordinamos día y horario, y el pago único de USD 80 se realiza al reservar (transferencia o medios digitales en ARS o USD).',
+      'faq.q5': '¿Después del diagnóstico estoy obligado a contratar algo más?',
+      'faq.a5': 'Para nada. El plan es 100% tuyo sin ataduras: lo podés aplicar por tu cuenta con tu equipo o, si querés ayuda para implementarlo, lo charlamos después.',
       'sis.eyebrow': 'Paso 02 · Implementación',
       'sis.lead': 'Si tu negocio funciona solo cuando vos estás encima recordando todo, es momento de armar un sistema.',
       'sis.heroCta': 'Hablar por WhatsApp →',
@@ -305,14 +317,14 @@
       'wa.general': 'Hola Gabriel, quiero conversar sobre mi negocio y definir cuál es el mejor punto de partida.',
     }),
     en: Object.freeze({
-      'meta.title': 'Gabriel Salas | Operational & AI Diagnosis',
-      'meta.desc': 'Your business should not stall when you are away. Lucidez 1-on-1 diagnosis (USD 80) to see what eats up your day and what to fix first.',
-      'meta.title.lucidez': 'Lucidez | Step 01 · 1-on-1 Diagnosis — Gabriel Salas',
-      'meta.desc.lucidez': 'Step 01 · 1-on-1 Diagnosis (USD 80). Organize your operation and define a clear plan before touching software.',
+      'meta.title': 'Gabriel Salas | Applied AI & Operational Order Consultant for Businesses',
+      'meta.desc': '1-on-1 Lucidez operational & applied AI diagnosis (USD 80) for business owners and SMBs: streamline processes and apply practical AI.',
+      'meta.title.lucidez': 'Lucidez | Operational & AI Business Diagnosis (USD 80) — Gabriel Salas',
+      'meta.desc.lucidez': '1-on-1 operational & practical AI diagnosis (USD 80): what to cut in 48 hrs, current AI roadmap, one-page priorities, and 15-day check-in.',
       'meta.title.sistemico': 'Sistémico | Step 02 · Implementation — Gabriel Salas',
       'meta.desc.sistemico': 'Step 02 · Implementation ($400 USD flat fee). Workflows, structured data, and practical AI so your business runs cleanly.',
-      'meta.title.creativo': 'Creative | Lab, music & experiments — Gabriel Salas',
-      'meta.desc.creativo': 'Gabriel Salas creative archive: interactive 5-node system, browser tools, electronic music (Jibril), story, and recommendations.',
+      'meta.title.creativo': 'Creative | AI Web Apps, System & Visual Lab — Gabriel Salas',
+      'meta.desc.creativo': 'Gabriel Salas creative lab: browser-native tools (Paraguay River Monitor, Omniesfera, Cianotipia), interactive 5-node system, music (Jibril), and recommendations.',
       'nav.skip': 'Skip to main content',
       'nav.home': 'Home',
       'nav.garumar': 'Garumar',
@@ -509,6 +521,18 @@
       'luc.t4.dd': '1-on-1 video call + actionable roadmap. We coordinate day, time, and payment method (bank transfer or digital payment in ARS/USD) directly on WhatsApp.',
       'luc.cta': 'Get my diagnosis →',
       'luc.next': 'See Step 02: Sistémico',
+      'faq.eyebrow': 'FAQ',
+      'faq.title': 'Common questions before booking.',
+      'faq.q1': 'How do you apply AI to a business without getting overwhelmed by tools?',
+      'faq.a1': 'First we sort out which tasks slow you down today, and only then we pick 1 or 2 real tools (like Gemini, ChatGPT, or Claude) for your computer—without bloating your subscriptions.',
+      'faq.q2': 'Do I need technical or coding skills to do Lucidez?',
+      'faq.a2': 'No. It is built for business owners, founders, and SMBs who want plain-language clarity, not tech jargon.',
+      'faq.q3': 'How does the session work and what exactly do I walk away with?',
+      'faq.a3': 'We meet 1-on-1 over video call to audit your real operation. You leave with what to cut in 48 hrs, an up-to-date AI map for your workflow, a one-page priority plan, and a 15-day follow-up check-in.',
+      'faq.q4': 'How do I book a slot and pay?',
+      'faq.a4': 'Message me on WhatsApp, we pick a day and time, and the one-time USD 80 fee is paid upon booking (bank transfer or digital payment in ARS or USD).',
+      'faq.q5': 'Am I locked into buying anything else after the diagnosis?',
+      'faq.a5': 'Not at all. The roadmap is 100% yours with zero strings attached: run it with your own team or, if you want help implementing it, we discuss it afterward.',
       'sis.eyebrow': 'Step 02 · Implementation',
       'sis.lead': 'If your business only works when you are watching every detail and remembering everything, it is time to build a system.',
       'sis.heroCta': 'Chat on WhatsApp →',
@@ -1027,12 +1051,61 @@
     }
   });
 
-  // 3g. Recalcular ScrollTrigger al abrir o cerrar desplegables
+  // 3g. Recalcular ScrollTrigger al abrir o cerrar desplegables + tracking FAQ
+  const trackEvent = (eventName, params = {}) => {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: eventName,
+        page_type: (d.body && d.body.dataset && d.body.dataset.page) || 'unknown',
+        page_lang: currentLang,
+        ...params,
+      });
+    } catch (e) { /* silencioso */ }
+  };
+
   safe(() => {
-    $$('.experiments-box, .testimonial-shot').forEach((box) => {
+    $$('.experiments-box, .testimonial-shot, .faq-item').forEach((box) => {
       box.addEventListener('toggle', () => {
         if (hasGSAP && window.ScrollTrigger) ScrollTrigger.refresh();
+        if (box.classList.contains('faq-item') && box.open) {
+          const q = $('summary', box);
+          trackEvent('faq_open', { faq_question: q ? q.textContent.trim().slice(0, 120) : '' });
+        }
       });
+    });
+  });
+
+  // 3h. Tracking de generación de leads (WhatsApp) y clics clave para GTM / GA4
+  safe(() => {
+    d.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href]');
+      if (!a) return;
+      const href = a.getAttribute('href') || '';
+      const loc = a.dataset.trackLoc || (a.classList.contains('wa-fab') ? 'wa_fab' : 'inline_link');
+      const label = (a.innerText || a.getAttribute('aria-label') || '').trim().slice(0, 90);
+
+      if (/wa\.me\/|api\.whatsapp\.com/i.test(href)) {
+        trackEvent('generate_lead', {
+          method: 'whatsapp',
+          cta_location: loc,
+          cta_text: label,
+          value: 80,
+          currency: 'USD',
+        });
+      } else if (a.hasAttribute('data-cta-start') || href === 'lucidez' || href === './#lucidez') {
+        trackEvent('select_cta', {
+          cta_location: loc,
+          cta_text: label,
+          destination: href,
+        });
+      } else if (/^https?:\/\//i.test(href) && !href.includes('gabisalasok.github.io/gabriel-salas-web')) {
+        trackEvent('outbound_project', {
+          cta_location: loc,
+          project_name: label,
+          link_url: href,
+        });
+      }
     });
   });
 
