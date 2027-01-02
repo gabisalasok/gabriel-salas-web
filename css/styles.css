@@ -208,6 +208,25 @@ button,a{font:inherit;color:inherit}
 .btn--ghost:active{scale:.97}
 .btn--ghost:focus-visible{outline:2px solid var(--brand-text);outline-offset:3px}
 
+.btn--secondary{
+  background:transparent;
+  color:var(--ink);
+  border:1.5px solid var(--line);
+  min-height:48px;
+  padding:13px 24px;
+  font-size:.95rem;
+  font-weight:700;
+  transition:border-color var(--t-hover) var(--ease),background-color var(--t-hover) var(--ease),scale .15s var(--ease);
+}
+@media (hover:hover){
+  .btn--secondary:hover{
+    border-color:var(--brand-text);
+    background:color-mix(in srgb,var(--brand) 7%,var(--surface));
+  }
+}
+.btn--secondary:active{scale:.97}
+.btn--secondary:focus-visible{outline:2px solid var(--brand-text);outline-offset:3px}
+
 .btn--sm{min-height:44px;padding:9px 18px;font-size:.86rem}
 .btn--full{width:100%}
 @media (min-width:860px){.btn--full{width:auto}}
@@ -651,8 +670,8 @@ button,a{font:inherit;color:inherit}
 .hero-focus__actions{
   display:flex;
   flex-wrap:wrap;
-  align-items:flex-start;
-  gap:12px 18px;
+  align-items:center;
+  gap:12px 14px;
   width:auto;
   padding-right:0;
 }
@@ -660,16 +679,55 @@ button,a{font:inherit;color:inherit}
   position:relative;
   z-index:2;
   justify-self:center;
-  width:min(260px,68vw);
-  pointer-events:none;
+  width:min(340px,100%);
 }
-.hero-focus__media picture{
-  display:block;
+.hero-photo{
+  position:relative;
   width:100%;
-  aspect-ratio:1100 / 1320;
+  aspect-ratio:4 / 5;
+  border-radius:var(--r-lg);
+  border:1px solid var(--line);
+  background:
+    radial-gradient(ellipse 85% 65% at 50% 18%,color-mix(in srgb,var(--brand) 14%,transparent),transparent 72%),
+    var(--surface);
   overflow:hidden;
-  -webkit-mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);
-  mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);
+  display:grid;
+  place-items:center;
+}
+.hero-photo__img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+}
+.photo-placeholder{
+  display:grid;
+  justify-items:center;
+  gap:14px;
+  padding:28px;
+  text-align:center;
+}
+.photo-placeholder__mark{
+  width:52px;
+  height:auto;
+  color:var(--brand-text);
+  opacity:.72;
+}
+.photo-placeholder__label{
+  margin:0;
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink);
+}
+.photo-placeholder__hint{
+  margin:0;
+  max-width:24ch;
+  font-size:.84rem;
+  line-height:1.45;
+  color:var(--muted);
 }
 @media (min-width:860px){
   .hero-focus{
@@ -679,9 +737,69 @@ button,a{font:inherit;color:inherit}
   .hero-focus__actions{padding-right:0}
   .hero-focus__media{
     justify-self:end;
-    width:min(360px,30vw);
-    margin-bottom:-28px;
+    width:min(380px,34vw);
   }
+}
+
+/* ===== BLOQUE QUIÉN SOY + PUENTE CREATIVO + INVERSIÓN ===== */
+.about-narrative{
+  margin-top:clamp(22px,3.2vw,32px);
+  max-width:66ch;
+  display:grid;
+  gap:18px;
+}
+.about-narrative p{
+  margin:0;
+  font-size:clamp(1.02rem,2.1vw,1.14rem);
+  line-height:1.68;
+  color:var(--muted);
+}
+.about-narrative p:first-child{
+  color:var(--ink);
+  font-weight:500;
+}
+.bridge-sec{
+  padding-block:clamp(36px,5vw,56px);
+}
+.bridge-note{
+  margin:0;
+  max-width:64ch;
+  font-size:clamp(.96rem,2vw,1.06rem);
+  line-height:1.6;
+  color:var(--muted);
+}
+.bridge-note a{
+  color:var(--brand-text);
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.bridge-note a:focus-visible{outline:2px solid var(--brand-text);outline-offset:3px;border-radius:4px}
+.value-strip{
+  margin:clamp(22px,3vw,30px) 0 24px;
+  padding:18px 22px;
+  border-radius:var(--r-md);
+  border:1px solid color-mix(in srgb,var(--brand) 42%,var(--line));
+  border-left:4px solid var(--brand);
+  background:color-mix(in srgb,var(--brand) 6%,var(--bg));
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:8px 18px;
+}
+.value-strip__price{
+  margin:0;
+  font-size:clamp(1.08rem,2.2vw,1.24rem);
+  font-weight:900;
+  letter-spacing:-.02em;
+  color:var(--ink);
+}
+.value-strip__price span{color:var(--brand-text)}
+.value-strip__note{
+  margin:0;
+  font-size:.9rem;
+  color:var(--muted);
 }
 
 /* ===== LUCIDEZ COMPACTO + GARUMAR SPOTLIGHT + 3 LÍNEAS ===== */
@@ -1540,10 +1658,8 @@ button,a{font:inherit;color:inherit}
   gap:16px;
   justify-items:start;
 }
+.closing__box .sec__title{max-width:26ch}
 .closing__box .sec__desc{max-width:none}
-@media (min-width:900px){
-  .closing__box .sec__title{white-space:nowrap}
-}
 .closing__actions{
   display:flex;
   flex-wrap:wrap;
@@ -1653,6 +1769,12 @@ button,a{font:inherit;color:inherit}
   font-size:clamp(2.9rem,9vw,5.6rem);
   line-height:.94;
   letter-spacing:-.045em;
+}
+.page-hero__title--editorial{
+  max-width:20ch;
+  font-size:clamp(2.05rem,5.2vw,3.55rem);
+  line-height:1.06;
+  letter-spacing:-.035em;
 }
 .page-hero__title .dot{color:var(--brand)}
 .page-hero__lead{
@@ -1769,6 +1891,32 @@ button,a{font:inherit;color:inherit}
 }
 .fit-card--no .fit-card__label{color:var(--muted)}
 .fit-card__desc{margin:0;font-size:1.02rem;line-height:1.6}
+.fit-list{
+  margin:0;
+  padding:0;
+  list-style:none;
+  display:grid;
+  gap:12px;
+}
+.fit-list li{
+  position:relative;
+  padding-left:20px;
+  font-size:.98rem;
+  line-height:1.58;
+  color:var(--ink);
+}
+.fit-card--no .fit-list li{color:var(--muted)}
+.fit-list li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.62em;
+  width:7px;
+  height:7px;
+  border-radius:2px;
+  background:var(--brand);
+}
+.fit-card--no .fit-list li::before{background:var(--line)}
 
 .terms-box{
   margin:24px 0 30px;
